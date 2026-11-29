@@ -1,0 +1,290 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29 11:05",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 3
+  },
+  {
+   "name": "The Verge AI",
+   "count": 1
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 7
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 0
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 1
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh9",
+   "title": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "lang": "Python",
+   "stars": "76,912",
+   "stars_today": "513 stars today"
+  },
+  {
+   "id": "gh15",
+   "title": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": "18,185",
+   "stars_today": "513 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1156,
+   "id": "n0"
+  },
+  {
+   "title": "Farewell",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1043,
+   "id": "n1"
+  },
+  {
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 925,
+   "id": "n2"
+  },
+  {
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 680,
+   "id": "n3"
+  },
+  {
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 328,
+   "id": "n4"
+  },
+  {
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 301,
+   "id": "n5"
+  },
+  {
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 273,
+   "id": "n6"
+  },
+  {
+   "title": "Diablo II",
+   "url": "https://www.filfre.net/2026/11/diablo-ii/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 263,
+   "id": "n7"
+  },
+  {
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 207,
+   "id": "n8"
+  },
+  {
+   "title": "Computer Disease (2020)",
+   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 207,
+   "id": "n9"
+  },
+  {
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 164,
+   "id": "n10"
+  },
+  {
+   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 162,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "RankTheSearch",
+   "url": "https://www.producthunt.com/products/rankthesearch",
+   "desc": "Make the TikTok posts your buyers are already searching for Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "ro",
+   "url": "https://www.producthunt.com/products/ro",
+   "desc": "I won't bother you Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "gutcheck",
+   "url": "https://www.producthunt.com/products/gutcheck-2",
+   "desc": "Check your gut against the internet, inside Claude Code Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "DearDarling",
+   "url": "https://www.producthunt.com/products/deardarling",
+   "desc": "A couples messenger with a mutual friend, Pip Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Cognition SWE-2.1",
+   "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+   "desc": "A long-horizon coding model with a 10x faster Ultrafast mode Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Bento",
+   "url": "https://www.producthunt.com/products/bento-11",
+   "desc": "Runnable lessons and interactive maps of GitHub repos Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "airoom",
+   "url": "https://www.producthunt.com/products/airoom",
+   "desc": "An open-source control room for your Claude Code agents Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Microsoft-Decision-1.1",
+   "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+   "desc": "Microsoft's decision model: calibrated, 2x faster, now GA Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "desc": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "desc": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
