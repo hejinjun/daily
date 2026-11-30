@@ -1,0 +1,279 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30 11:31",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 5
+  },
+  {
+   "name": "The Verge AI",
+   "count": 2
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 9
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 0
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 1
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [],
+ "news": [
+  {
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 702,
+   "id": "n0"
+  },
+  {
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 332,
+   "id": "n1"
+  },
+  {
+   "title": "If you want failover to work well, use it often",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 321,
+   "id": "n2"
+  },
+  {
+   "title": "The Math Behind Counter-Strike Surfing",
+   "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 309,
+   "id": "n3"
+  },
+  {
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 288,
+   "id": "n4"
+  },
+  {
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 249,
+   "id": "n5"
+  },
+  {
+   "title": "\"This message has been on the screen for almost two hours now.\"",
+   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 237,
+   "id": "n6"
+  },
+  {
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "url": "https://github.com/abedegno/borland-reborn",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 205,
+   "id": "n7"
+  },
+  {
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 204,
+   "id": "n8"
+  },
+  {
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 201,
+   "id": "n9"
+  },
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 192,
+   "id": "n10"
+  },
+  {
+   "title": "An exhaustive review of design tool hover areas",
+   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 189,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Aide",
+   "url": "https://www.producthunt.com/products/aide-4",
+   "desc": "Minimalist Activity Monitor for Mac Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Pulldog",
+   "url": "https://www.producthunt.com/products/pulldog",
+   "desc": "All your PRs. In your pocket. Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "GLM-5.4",
+   "url": "https://www.producthunt.com/products/z-ai",
+   "desc": "Z.ai's first loop transformer, built for coding Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Nashra",
+   "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+   "desc": "A Hub to productize your expertise Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "ContentIn for Agents",
+   "url": "https://www.producthunt.com/products/contentin",
+   "desc": "Schedule LinkedIn posts from Claude or ChatGPT, free Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "T-Scriptor for iPhone & iPad",
+   "url": "https://www.producthunt.com/products/t-scriptor",
+   "desc": "Free on-device lecture notes, Pencil sync & your own AI Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "IconJar 3",
+   "url": "https://www.producthunt.com/products/iconjar",
+   "desc": "Every icon you own, in one searchable library on your Mac Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Earth Now",
+   "url": "https://www.producthunt.com/products/earth-now",
+   "desc": "The real Earth, right now, as your Mac's wallpaper Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "desc": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelv",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "sqlite-utils 4.2.2",
+   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "desc": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Inside Snowflake’s 2,500-Engineer AI Software Factory | Vivek Raghunathan",
+   "url": "https://creatoreconomy.so/p/inside-snowflakes-2500-engineer-ai-software-factory-vivek",
+   "desc": "Watch now (43 mins) | How Snowflake’s engineering org went AI native, from letting chaos reign to agents fully writing close to half of its commits",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b9"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
