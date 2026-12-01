@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01 18:57",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 3
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 5
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 13
+  },
+  {
+   "name": "The Verge AI",
+   "count": 7
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh1",
+   "title": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": "331,229",
+   "stars_today": "911 stars today"
+  },
+  {
+   "id": "gh2",
+   "title": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+   "lang": "Python",
+   "stars": "69,117",
+   "stars_today": "723 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": "20,727",
+   "stars_today": "247 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "openvinotoolkit/openvino",
+   "url": "https://github.com/openvinotoolkit/openvino",
+   "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "lang": "C++",
+   "stars": "13,388",
+   "stars_today": "143 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 891,
+   "id": "n0"
+  },
+  {
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 667,
+   "id": "n1"
+  },
+  {
+   "title": "Philip Emanuel Weidmann has died",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 521,
+   "id": "n2"
+  },
+  {
+   "title": "We Must Pace the Frontier, Part 2",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 510,
+   "id": "n3"
+  },
+  {
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 472,
+   "id": "n4"
+  },
+  {
+   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+   "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 436,
+   "id": "n5"
+  },
+  {
+   "title": "A Visual Guide to Agent Harnesses",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 305,
+   "id": "n6"
+  },
+  {
+   "title": "Usb2shell: Root on Linux from a USB Plug-In",
+   "url": "https://usb2shell.com/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 273,
+   "id": "n7"
+  },
+  {
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 272,
+   "id": "n8"
+  },
+  {
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 256,
+   "id": "n9"
+  },
+  {
+   "title": "Writing a paper is no longer a signal",
+   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 244,
+   "id": "n10"
+  },
+  {
+   "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+   "url": "https://adventofpuzzles.io/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 241,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "keypaste",
+   "url": "https://www.producthunt.com/products/keypaste-2",
+   "desc": "A local password manager your AI agents ask before using Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Obvious",
+   "url": "https://www.producthunt.com/products/obvious",
+   "desc": "Build your dream software factory Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Wrap",
+   "url": "https://www.producthunt.com/products/wrap-for-mac",
+   "desc": "The Mac recorder that knows what you did Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Responsly AI",
+   "url": "https://www.producthunt.com/products/responsly-ai",
+   "desc": "AI that replies to your Google reviews for you Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Dear Santa",
+   "url": "https://www.producthunt.com/products/dear-santa-2",
+   "desc": "Personalized Santa video that says your child's name Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "One",
+   "url": "https://www.producthunt.com/products/one-11",
+   "desc": "The trust layer for AI agents Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Chores with Friends",
+   "url": "https://www.producthunt.com/products/chores-with-friends",
+   "desc": "Call a friend while you clean Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Inba",
+   "url": "https://www.producthunt.com/products/inba",
+   "desc": "A group chat where your AI agents share context Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Week Progress",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "desc": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress thr",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "My recent talks on the state of post-training & open models",
+   "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "desc": "Some things I’ve spent a lot of time on in the last few months.",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b4"
+  },
+  {
+   "title": "The Organizational AI Gap",
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "desc": "Single-player AIs in a multiplayer world",
+   "source": "One Useful Thing（Ethan Mollick）",
+   "lang": "en",
+   "id": "b5"
+  },
+  {
+   "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+   "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+   "desc": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+   "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+   "desc": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "url": "https://latent.space/p/canva/",
+   "desc": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b8"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
