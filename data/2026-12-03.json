@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03 01:33",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 2
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 2
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 3
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 20
+  },
+  {
+   "name": "The Verge AI",
+   "count": 10
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 1
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "lang": "Python",
+   "stars": "32,828",
+   "stars_today": "1,593 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "lang": "Python",
+   "stars": "74,729",
+   "stars_today": "557 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars": "215,118",
+   "stars_today": "842 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "nginx/nginx",
+   "url": "https://github.com/nginx/nginx",
+   "desc": "The official NGINX Open Source repository.",
+   "lang": "C",
+   "stars": "34,234",
+   "stars_today": "130 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "lang": "HTML",
+   "stars": "77,716",
+   "stars_today": "807 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "lang": "TypeScript",
+   "stars": "15,593",
+   "stars_today": "399 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "mjmirza/app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+   "lang": "Shell",
+   "stars": "10,495",
+   "stars_today": "395 stars today"
+  },
+  {
+   "id": "gh12",
+   "title": "Tracer-Cloud/opensre",
+   "url": "https://github.com/Tracer-Cloud/opensre",
+   "desc": "The open-source agent for CI/CD reliability.",
+   "lang": "Python",
+   "stars": "17,523",
+   "stars_today": "303 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "toeverything/AFFiNE",
+   "url": "https://github.com/toeverything/AFFiNE",
+   "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "lang": "TypeScript",
+   "stars": "81,630",
+   "stars_today": "466 stars today"
+  },
+  {
+   "id": "gh14",
+   "title": "XiaoYouChR/Ghost-Downloader-3",
+   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+   "desc": "The only downloader you need. 下载器的集大成者。",
+   "lang": "Python",
+   "stars": "23,354",
+   "stars_today": "771 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1713,
+   "id": "n0"
+  },
+  {
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 728,
+   "id": "n1"
+  },
+  {
+   "title": "Ty 1.0: Fast Python type checker and language server",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 691,
+   "id": "n2"
+  },
+  {
+   "title": "Advent of Code 2026",
+   "url": "https://adventofcode.com/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 667,
+   "id": "n3"
+  },
+  {
+   "title": "Don't Trust People Who Talk Like This",
+   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 611,
+   "id": "n4"
+  },
+  {
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 476,
+   "id": "n5"
+  },
+  {
+   "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 465,
+   "id": "n6"
+  },
+  {
+   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "url": "https://hugo0.com/micromorts",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 415,
+   "id": "n7"
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 404,
+   "id": "n8"
+  },
+  {
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 388,
+   "id": "n9"
+  },
+  {
+   "title": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 382,
+   "id": "n10"
+  },
+  {
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 356,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "readywhen",
+   "url": "https://www.producthunt.com/products/readywhen",
+   "desc": "Your personal assistant on your phone Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Wellows 2.0",
+   "url": "https://www.producthunt.com/products/wellows-3",
+   "desc": "Get cited in ChatGPT and Google AI, and stay cited Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Thrivea",
+   "url": "https://www.producthunt.com/products/thrivea",
+   "desc": "Free hiring for startups, HR for every day after Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Keynod",
+   "url": "https://www.producthunt.com/products/keynod",
+   "desc": "Let AI agents use your API keys without ever seeing them Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Friday",
+   "url": "https://www.producthunt.com/products/friday-work",
+   "desc": "Claude Code writes it. Codex reviews it. You ship it. Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "HobCrew",
+   "url": "https://www.producthunt.com/products/hobcrew",
+   "desc": "Ready-made AI crews for everyday routines Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Snuggly",
+   "url": "https://www.producthunt.com/products/snuggly",
+   "desc": "Mac clipboard history that strips trackers & hidden prompts Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "jager.social",
+   "url": "https://www.producthunt.com/products/jager-social",
+   "desc": "Clean up your late-night posts from WhatsApp or Telegram Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "desc": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishi",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette 1.0a46",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "desc": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format t",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "desc": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x spee",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "AT Protocol: The Spaces Public Beta is Now Live",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "desc": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for priv",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+   "desc": "December 1, 2026 — Amazon, the open frontier lab?",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+   "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+   "desc": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
