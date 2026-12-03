@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04 05:35",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 5
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 3
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 19
+  },
+  {
+   "name": "The Verge AI",
+   "count": 10
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 5
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh9",
+   "title": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "lang": "Python",
+   "stars": "80,181",
+   "stars_today": "687 stars today"
+  },
+  {
+   "id": "gh15",
+   "title": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": "21,534",
+   "stars_today": "702 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 2696,
+   "id": "n0"
+  },
+  {
+   "title": "I wish we’d stop talking about how we’re going to cure cancer",
+   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1198,
+   "id": "n1"
+  },
+  {
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 673,
+   "id": "n2"
+  },
+  {
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 538,
+   "id": "n3"
+  },
+  {
+   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+   "url": "https://www.grilled.media/feed-a-bee/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 457,
+   "id": "n4"
+  },
+  {
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 430,
+   "id": "n5"
+  },
+  {
+   "title": "How Far Behind Are Open-Weight Models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 376,
+   "id": "n6"
+  },
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 339,
+   "id": "n7"
+  },
+  {
+   "title": "Laravel for COBOL",
+   "url": "https://github.com/pihedy/laravel-cobol",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 314,
+   "id": "n8"
+  },
+  {
+   "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 244,
+   "id": "n9"
+  },
+  {
+   "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 238,
+   "id": "n10"
+  },
+  {
+   "title": "NixOS 26.11",
+   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 182,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "VoxFusion Command Mode",
+   "url": "https://www.producthunt.com/products/voxfusion",
+   "desc": "Voice commands in any app using your local AI CLIs Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "siliXon",
+   "url": "https://www.producthunt.com/products/silixon",
+   "desc": "Design and order circuit boards from ChatGPT or Claude Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Capstacker",
+   "url": "https://www.producthunt.com/products/capstacker",
+   "desc": "Hire execs and senior talent. Pay on results. Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Dark Studio",
+   "url": "https://www.producthunt.com/products/dark-studio",
+   "desc": "Turns AI agents into skilled video editors Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Faraday for iPhone",
+   "url": "https://www.producthunt.com/products/faraday-4",
+   "desc": "The quickest, most organised inbox for you. Web, Mac, iOS Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Wiro AI",
+   "url": "https://www.producthunt.com/products/wiro-ai",
+   "desc": "AI agents with their own computer do the work you outsource Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "MAI Realtime 1",
+   "url": "https://www.producthunt.com/products/mai-image-2-3",
+   "desc": "Microsoft's first speech-to-speech model, from $0.01/min Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Waku Agent",
+   "url": "https://www.producthunt.com/products/waku-one",
+   "desc": "Say it once on your phone, and every AI agent remembers Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Quoting Matthew Prince",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "desc": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the J",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Datasette Charts: Datasette Advent Day 2",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "desc": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, c",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "datasette 1.0a47",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+   "desc": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the r",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+   "desc": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b4"
+  },
+  {
+   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+   "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+   "desc": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+   "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+   "desc": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b8"
+  },
+  {
+   "title": "Are Newsletters Dead, or Just Not Only for Humans Anymore?",
+   "url": "https://creatoreconomy.so/p/are-newsletters-dead-or-just-not",
+   "desc": "What I think people will still read themselves, and what they'll hand to their agents",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b11"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
