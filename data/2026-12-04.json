@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04 05:35",
+ "generated_at": "2026-12-04 19:05",
  "trends": [],
  "source_stats": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "name": "OpenAI News",
-   "count": 5
+   "count": 3
   },
   {
    "name": "Google DeepMind",
@@ -25,7 +25,7 @@
   },
   {
    "name": "TechCrunch AI",
-   "count": 19
+   "count": 12
   },
   {
    "name": "The Verge AI",
@@ -37,7 +37,7 @@
   },
   {
    "name": "量子位",
-   "count": 5
+   "count": 10
   },
   {
    "name": "Product Hunt",
@@ -87,8 +87,8 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "lang": "Python",
-   "stars": "80,181",
-   "stars_today": "687 stars today"
+   "stars": "80,492",
+   "stars_today": "689 stars today"
   },
   {
    "id": "gh15",
@@ -96,27 +96,27 @@
    "url": "https://github.com/zhouxiaoka/autoclip",
    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "lang": "Python",
-   "stars": "21,534",
-   "stars_today": "702 stars today"
+   "stars": "21,914",
+   "stars_today": "694 stars today"
   }
  ],
  "news": [
   {
-   "title": "NSA advises immediate transition to post-quantum cryptography",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 2696,
+   "points": 904,
    "id": "n0"
   },
   {
-   "title": "I wish we’d stop talking about how we’re going to cure cancer",
-   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 1198,
+   "points": 886,
    "id": "n1"
   },
   {
@@ -125,53 +125,44 @@
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 673,
+   "points": 861,
    "id": "n2"
   },
   {
-   "title": "Prelude 9B open European model",
-   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 538,
+   "points": 738,
    "id": "n3"
   },
   {
-   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-   "url": "https://www.grilled.media/feed-a-bee/",
-   "desc": "",
-   "source": "Hacker News",
-   "lang": "en",
-   "points": 457,
-   "id": "n4"
-  },
-  {
-   "title": "Rex is now available to everyone",
-   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-   "desc": "",
-   "source": "Hacker News",
-   "lang": "en",
-   "points": 430,
-   "id": "n5"
-  },
-  {
-   "title": "How Far Behind Are Open-Weight Models?",
+   "title": "How far behind are open-weight models?",
    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 376,
-   "id": "n6"
+   "points": 680,
+   "id": "n4"
   },
   {
-   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 616,
+   "id": "n5"
+  },
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 339,
-   "id": "n7"
+   "points": 510,
+   "id": "n6"
   },
   {
    "title": "Laravel for COBOL",
@@ -179,95 +170,120 @@
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 314,
+   "points": 444,
+   "id": "n7"
+  },
+  {
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 444,
    "id": "n8"
   },
   {
-   "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 244,
+   "points": 341,
    "id": "n9"
   },
   {
-   "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 238,
+   "points": 313,
    "id": "n10"
   },
   {
-   "title": "NixOS 26.11",
-   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
    "desc": "",
    "source": "Hacker News",
    "lang": "en",
-   "points": 182,
+   "points": 266,
    "id": "n11"
   }
  ],
  "products": [
   {
    "id": "ph0",
-   "title": "VoxFusion Command Mode",
-   "url": "https://www.producthunt.com/products/voxfusion",
-   "desc": "Voice commands in any app using your local AI CLIs Discussion | Link"
+   "title": "Duospot",
+   "url": "https://www.producthunt.com/products/duospot",
+   "desc": "Leave a photo in the spot it was taken Discussion | Link"
   },
   {
    "id": "ph1",
-   "title": "siliXon",
-   "url": "https://www.producthunt.com/products/silixon",
-   "desc": "Design and order circuit boards from ChatGPT or Claude Discussion | Link"
+   "title": "Otari by Mozilla AI",
+   "url": "https://www.producthunt.com/products/mozilla-ai",
+   "desc": "Every model and tool your agents need Discussion | Link"
   },
   {
    "id": "ph2",
-   "title": "Capstacker",
-   "url": "https://www.producthunt.com/products/capstacker",
-   "desc": "Hire execs and senior talent. Pay on results. Discussion | Link"
+   "title": "Stuck Hunt",
+   "url": "https://www.producthunt.com/products/stuck-hunt",
+   "desc": "Rex session cleanup game Discussion | Link"
   },
   {
    "id": "ph3",
-   "title": "Dark Studio",
-   "url": "https://www.producthunt.com/products/dark-studio",
-   "desc": "Turns AI agents into skilled video editors Discussion | Link"
+   "title": "Notchy",
+   "url": "https://www.producthunt.com/products/notchy-2",
+   "desc": "The notch Windows never had. Now it talks back. Discussion | Link"
   },
   {
    "id": "ph4",
-   "title": "Faraday for iPhone",
-   "url": "https://www.producthunt.com/products/faraday-4",
-   "desc": "The quickest, most organised inbox for you. Web, Mac, iOS Discussion | Link"
+   "title": "SoduWork",
+   "url": "https://www.producthunt.com/products/soduwork",
+   "desc": "AI that works for every role Discussion | Link"
   },
   {
    "id": "ph5",
-   "title": "Wiro AI",
-   "url": "https://www.producthunt.com/products/wiro-ai",
-   "desc": "AI agents with their own computer do the work you outsource Discussion | Link"
+   "title": "Doodle 1.0 for Windows",
+   "url": "https://www.producthunt.com/products/doodle-5",
+   "desc": "Talk into any app, get meeting notes, grow new skills Discussion | Link"
   },
   {
    "id": "ph6",
-   "title": "MAI Realtime 1",
-   "url": "https://www.producthunt.com/products/mai-image-2-3",
-   "desc": "Microsoft's first speech-to-speech model, from $0.01/min Discussion | Link"
+   "title": "Capies",
+   "url": "https://www.producthunt.com/products/capies",
+   "desc": "Your desktop companion for a smoother workflow Discussion | Link"
   },
   {
    "id": "ph7",
-   "title": "Waku Agent",
-   "url": "https://www.producthunt.com/products/waku-one",
-   "desc": "Say it once on your phone, and every AI agent remembers Discussion | Link"
+   "title": "Chrupio",
+   "url": "https://www.producthunt.com/products/chrupio",
+   "desc": "Records Slack huddles, knows voices, runs on Claude Code Discussion | Link"
   }
  ],
  "bloggers": [
+  {
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "desc": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( ad",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette-graphql 3.1a0",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "desc": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
   {
    "title": "Quoting Matthew Prince",
    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
    "desc": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the J",
    "source": "Simon Willison",
    "lang": "en",
-   "id": "b0"
+   "id": "b2"
   },
   {
    "title": "Datasette Charts: Datasette Advent Day 2",
@@ -275,15 +291,7 @@
    "desc": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, c",
    "source": "Simon Willison",
    "lang": "en",
-   "id": "b1"
-  },
-  {
-   "title": "datasette 1.0a47",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-   "desc": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the r",
-   "source": "Simon Willison",
-   "lang": "en",
-   "id": "b2"
+   "id": "b3"
   },
   {
    "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
@@ -294,12 +302,28 @@
    "id": "b4"
   },
   {
+   "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+   "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+   "desc": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+   "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+   "desc": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b8"
+  },
+  {
    "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
    "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
    "desc": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
    "source": "Latent Space（swyx）",
    "lang": "en",
-   "id": "b7"
+   "id": "b9"
   },
   {
    "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
@@ -307,7 +331,7 @@
    "desc": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
    "source": "Latent Space（swyx）",
    "lang": "en",
-   "id": "b8"
+   "id": "b10"
   },
   {
    "title": "Are Newsletters Dead, or Just Not Only for Humans Anymore?",
