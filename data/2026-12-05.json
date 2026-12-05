@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05 11:40",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 11
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 2
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 3
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 15
+  },
+  {
+   "name": "The Verge AI",
+   "count": 10
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 8
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "339,650",
+   "stars_today": "694 stars today"
+  },
+  {
+   "id": "gh1",
+   "title": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "desc": "Bitcoin Core integration/staging tree",
+   "lang": "C++",
+   "stars": "91,070",
+   "stars_today": "49 stars today"
+  },
+  {
+   "id": "gh2",
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": "17,309",
+   "stars_today": "231 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": "20,470",
+   "stars_today": "297 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "Universidade-Livre/ciencia-da-computacao",
+   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+   "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+   "lang": "",
+   "stars": "21,336",
+   "stars_today": "59 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "ravindu644/Droidspaces-OSS",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+   "lang": "Kotlin",
+   "stars": "3,120",
+   "stars_today": "135 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "7,245",
+   "stars_today": "28 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "lang": "TypeScript",
+   "stars": "31,428",
+   "stars_today": "66 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Chrome DevTools for coding agents",
+   "lang": "TypeScript",
+   "stars": "60,651",
+   "stars_today": "158 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "TauricResearch/TradingAgents",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "desc": "TradingAgents: Towards Agentic Finance Research",
+   "lang": "TypeScript",
+   "stars": "125,199",
+   "stars_today": "215 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 804,
+   "id": "n0"
+  },
+  {
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 505,
+   "id": "n1"
+  },
+  {
+   "title": "Avoiding embarrassment is getting expensive",
+   "url": "https://tornikeo.com/avoiding-embarrassment/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 458,
+   "id": "n2"
+  },
+  {
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 438,
+   "id": "n3"
+  },
+  {
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 395,
+   "id": "n4"
+  },
+  {
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 353,
+   "id": "n5"
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 323,
+   "id": "n6"
+  },
+  {
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 321,
+   "id": "n7"
+  },
+  {
+   "title": "Got PQC?",
+   "url": "https://www.gotpqc.com",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 314,
+   "id": "n8"
+  },
+  {
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 306,
+   "id": "n9"
+  },
+  {
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 268,
+   "id": "n10"
+  },
+  {
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 235,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph1",
+   "title": "Google Search Console AI Insights",
+   "url": "https://www.producthunt.com/products/google",
+   "desc": "Track your website's visibility in Google AI Search Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Deeta",
+   "url": "https://www.producthunt.com/products/deeta",
+   "desc": "Remembers what you need to know about your contacts Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "MiniMax M4",
+   "url": "https://www.producthunt.com/products/minimax",
+   "desc": "Scaling intelligence under compute constraints Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "MAI Transcribe 2.5",
+   "url": "https://www.producthunt.com/products/mai-image-2-3",
+   "desc": "Speech-to-text for 65 languages at $0.10 per audio hour Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Mikama for Stripe",
+   "url": "https://www.producthunt.com/products/mikama-for-stripe",
+   "desc": "Turn your Stripe Dashboard into a full set of books Discussion | Link"
+  },
+  {
+   "id": "ph8",
+   "title": "finerd split",
+   "url": "https://www.producthunt.com/products/finerd-split",
+   "desc": "An AI agent for splitting expenses in your group chat Discussion | Link"
+  },
+  {
+   "id": "ph10",
+   "title": "Netclicker",
+   "url": "https://www.producthunt.com/products/netclicker",
+   "desc": "Turn your phone into a streaming remote for your computer Discussion | Link"
+  },
+  {
+   "id": "ph11",
+   "title": "sploithound",
+   "url": "https://www.producthunt.com/products/sploithound",
+   "desc": "Spot fake exploits and hidden malware in GitHub repos Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "desc": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty o",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "desc": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "November sponsors-only newsletter",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "desc": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "desc": "December 4, 2026 — Is this loss?",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "desc": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b8"
+  },
+  {
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "desc": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b9"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
