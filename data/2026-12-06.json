@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06 11:18",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 14
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 2
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 1
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 8
+  },
+  {
+   "name": "The Verge AI",
+   "count": 4
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh1",
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "lang": "Python",
+   "stars": "24,514",
+   "stars_today": "81 stars today"
+  },
+  {
+   "id": "gh2",
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": "81,265",
+   "stars_today": "181 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lang": "C++",
+   "stars": "52,107",
+   "stars_today": "804 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "ggml-org/llama.cpp",
+   "url": "https://github.com/ggml-org/llama.cpp",
+   "desc": "LLM inference in C/C++",
+   "lang": "C++",
+   "stars": "137,676",
+   "stars_today": "173 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": "21,932",
+   "stars_today": "274 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "lang": "Python",
+   "stars": "77,369",
+   "stars_today": "397 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "figma/mcp-server-guide",
+   "url": "https://github.com/figma/mcp-server-guide",
+   "desc": "A guide on how to use the Figma MCP server",
+   "lang": "Python",
+   "stars": "2,418",
+   "stars_today": "14 stars today"
+  },
+  {
+   "id": "gh12",
+   "title": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "lang": "",
+   "stars": "134,932",
+   "stars_today": "1,600 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "ArnasDon/wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "lang": "TypeScript",
+   "stars": "3,294",
+   "stars_today": "167 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1068,
+   "id": "n0"
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 944,
+   "id": "n1"
+  },
+  {
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 565,
+   "id": "n2"
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 343,
+   "id": "n3"
+  },
+  {
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 309,
+   "id": "n4"
+  },
+  {
+   "title": "RSS Still Works",
+   "url": "https://toolbox.rss.here.now/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 264,
+   "id": "n5"
+  },
+  {
+   "title": "Why not rewrite ESLint in Rust?",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 243,
+   "id": "n6"
+  },
+  {
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 238,
+   "id": "n7"
+  },
+  {
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 214,
+   "id": "n8"
+  },
+  {
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 182,
+   "id": "n9"
+  },
+  {
+   "title": "Owls in Towels",
+   "url": "https://owlsintowels.org/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 176,
+   "id": "n10"
+  },
+  {
+   "title": "The need for at least a third mobile OS option",
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 145,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "CybeDefend Open Source",
+   "url": "https://www.producthunt.com/products/cybedefend",
+   "desc": "The open source Snyk alternative your coding agent runs Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Naksa",
+   "url": "https://www.producthunt.com/products/naksa",
+   "desc": "Free self-hostable PDF signing, whiteboard & diagram studio Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Burrow for Mac",
+   "url": "https://www.producthunt.com/products/burrow-for-mac-2",
+   "desc": "Finder meets Notion, on your own files Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Wispr Flow Canto-2",
+   "url": "https://www.producthunt.com/products/wisprflow",
+   "desc": "Wispr Flow's new speech model, 10x bigger than Canto-1 Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "still.boom",
+   "url": "https://www.producthunt.com/products/still-boom",
+   "desc": "Apple Music on a cassette deck you can flip Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Deskora",
+   "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+   "desc": "Animated seasonal effects over your Mac desktop Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Little Guard",
+   "url": "https://www.producthunt.com/products/little-guard",
+   "desc": "Leave agents running and lock it if someone touches your Mac Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Marsell",
+   "url": "https://www.producthunt.com/products/marsell",
+   "desc": "Content, marketing and sales on autopilot Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "desc": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "desc": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "desc": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standa",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Quoting Lawrence Lessig",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "desc": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
