@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07 11:35",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 12
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 7
+  },
+  {
+   "name": "The Verge AI",
+   "count": 4
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 2
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh4",
+   "title": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": "3,511",
+   "stars_today": "304 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "lang": "Python",
+   "stars": "7,472",
+   "stars_today": "2,723 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 817,
+   "id": "n0"
+  },
+  {
+   "title": "LLM UI smells and how to avoid them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 800,
+   "id": "n1"
+  },
+  {
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 581,
+   "id": "n2"
+  },
+  {
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 538,
+   "id": "n3"
+  },
+  {
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 504,
+   "id": "n4"
+  },
+  {
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 450,
+   "id": "n5"
+  },
+  {
+   "title": "I randomly started caring about coconut water",
+   "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 365,
+   "id": "n6"
+  },
+  {
+   "title": "How Hot Are Mitochondria?",
+   "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 312,
+   "id": "n7"
+  },
+  {
+   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 274,
+   "id": "n8"
+  },
+  {
+   "title": "How fast can you break an elliptic curve?",
+   "url": "https://ecdlp.live/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 238,
+   "id": "n9"
+  },
+  {
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 197,
+   "id": "n10"
+  },
+  {
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 190,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Mira",
+   "url": "https://www.producthunt.com/products/mirasim",
+   "desc": "The agent workspace for builders who can't stop shipping Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "HeyDock",
+   "url": "https://www.producthunt.com/products/heydock",
+   "desc": "A Mac Dock that changes with whatever you're working on Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "SixWings",
+   "url": "https://www.producthunt.com/products/sixwings",
+   "desc": "Turn GEO into a service your agency can sell and deliver Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "2026 Year in Code",
+   "url": "https://www.producthunt.com/products/2026-year-in-code",
+   "desc": "Your coding year summarized with GitHub Wrapped Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "musicrank",
+   "url": "https://www.producthunt.com/products/musicrank",
+   "desc": "Every streaming chart, added up into one Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Ultramock",
+   "url": "https://www.producthunt.com/products/ultramock",
+   "desc": "The design tool for creating premium product visuals Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Spelly",
+   "url": "https://www.producthunt.com/products/spelly-ai",
+   "desc": "See where your pronunciation goes wrong, and how to fix it Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "HideTheRest",
+   "url": "https://www.producthunt.com/products/hidetherest",
+   "desc": "Hide, blur or black out any part of your Mac screen. Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "desc": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use D",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "The Case for AI Systems Engineering",
+   "url": "https://latent.space/p/aisys/",
+   "desc": "A systems thinking approach to AI Engineering",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "desc": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b8"
+  },
+  {
+   "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
+   "url": "https://creatoreconomy.so/p/how-i-built-the-most-ai-pilled-company-jacob-sansbury",
+   "desc": "Watch now (33 mins) | How Jacob’s 10-person team spends 30x payroll on tokens and lets agents ship 77K+ changes directly to production",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b11"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
