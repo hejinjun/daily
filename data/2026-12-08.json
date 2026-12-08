@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08 15:45",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 2
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 10
+  },
+  {
+   "name": "The Verge AI",
+   "count": 2
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh6",
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": "12,184",
+   "stars_today": "1,026 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "lukasz-madon/awesome-remote-job",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "desc": "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+   "lang": "",
+   "stars": "54,743",
+   "stars_today": "1,780 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "flectar/mail",
+   "url": "https://github.com/flectar/mail",
+   "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "lang": "Rust",
+   "stars": "3,298",
+   "stars_today": "270 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "lang": "JavaScript",
+   "stars": "32,434",
+   "stars_today": "124 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "avelino/awesome-go",
+   "url": "https://github.com/avelino/awesome-go",
+   "desc": "A curated list of awesome Go frameworks, libraries and software",
+   "lang": "Go",
+   "stars": "198,328",
+   "stars_today": "219 stars today"
+  },
+  {
+   "id": "gh14",
+   "title": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "lang": "JavaScript",
+   "stars": "105,866",
+   "stars_today": "712 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 896,
+   "id": "n0"
+  },
+  {
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 602,
+   "id": "n1"
+  },
+  {
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 563,
+   "id": "n2"
+  },
+  {
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 547,
+   "id": "n3"
+  },
+  {
+   "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 540,
+   "id": "n4"
+  },
+  {
+   "title": "They are vibecoding in the field",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 531,
+   "id": "n5"
+  },
+  {
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 346,
+   "id": "n6"
+  },
+  {
+   "title": "Tesla and SpaceX end talks over merger",
+   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 342,
+   "id": "n7"
+  },
+  {
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 341,
+   "id": "n8"
+  },
+  {
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 308,
+   "id": "n9"
+  },
+  {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 305,
+   "id": "n10"
+  },
+  {
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 241,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Ante",
+   "url": "https://www.producthunt.com/products/ante-3",
+   "desc": "The knowledge base for the AI era Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Miga",
+   "url": "https://www.producthunt.com/products/miga",
+   "desc": "Turn TikTok and Instagram recipes into real recipes Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "OpenBase by Afterfault",
+   "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+   "desc": "Browser infrastructure for AI agents Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "SubQ Savant",
+   "url": "https://www.producthunt.com/products/subq-savant",
+   "desc": "A 4M-token reasoning model for long documents and code Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Hook Demo",
+   "url": "https://www.producthunt.com/products/hook-demo",
+   "desc": "Social content for your app, cut from your own footage Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "HelpRange",
+   "url": "https://www.producthunt.com/products/helprange",
+   "desc": "Let buyers ask their own AI about your data room Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "axel.md",
+   "url": "https://www.producthunt.com/products/axel-3",
+   "desc": "Agent orchestration in the terminal, designed for Rex Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Lossless Locker",
+   "url": "https://www.producthunt.com/products/lossless-locker",
+   "desc": "Take your music back. Stream it everywhere. Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "desc": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land i",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "desc": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "desc": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "desc": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Tayl",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "RSI's human factors",
+   "url": "https://www.interconnects.ai/p/rsis-human-factors",
+   "desc": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b4"
+  },
+  {
+   "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+   "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+   "desc": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "url": "https://latent.space/p/multiply/",
+   "desc": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
