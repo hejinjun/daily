@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09 14:48",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 21
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 3
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 1
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 2
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 19
+  },
+  {
+   "name": "The Verge AI",
+   "count": 8
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Chrome DevTools for coding agents",
+   "lang": "TypeScript",
+   "stars": "62,407",
+   "stars_today": "398 stars today"
+  },
+  {
+   "id": "gh1",
+   "title": "helm/helm",
+   "url": "https://github.com/helm/helm",
+   "desc": "The Kubernetes Package Manager",
+   "lang": "Go",
+   "stars": "30,781",
+   "stars_today": "23 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "lang": "TypeScript",
+   "stars": "83,523",
+   "stars_today": "129 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "prettier/prettier",
+   "url": "https://github.com/prettier/prettier",
+   "desc": "Prettier is an opinionated code formatter.",
+   "lang": "JavaScript",
+   "stars": "52,759",
+   "stars_today": "19 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "fluxcd/flux2",
+   "url": "https://github.com/fluxcd/flux2",
+   "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+   "lang": "Go",
+   "stars": "8,756",
+   "stars_today": "13 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "lang": "Python",
+   "stars": "82,579",
+   "stars_today": "219 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": "21,756",
+   "stars_today": "1,187 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "elastic/elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+   "lang": "Java",
+   "stars": "79,149",
+   "stars_today": "18 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "nodejs/node",
+   "url": "https://github.com/nodejs/node",
+   "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
+   "lang": "JavaScript",
+   "stars": "123,773",
+   "stars_today": "45 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "9,341",
+   "stars_today": "714 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 981,
+   "id": "n0"
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 799,
+   "id": "n1"
+  },
+  {
+   "title": "Ask HN: I'm burned out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 797,
+   "id": "n2"
+  },
+  {
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 773,
+   "id": "n3"
+  },
+  {
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 767,
+   "id": "n4"
+  },
+  {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 406,
+   "id": "n5"
+  },
+  {
+   "title": "Vega",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 367,
+   "id": "n6"
+  },
+  {
+   "title": "After the Lead Detonation in Iowa",
+   "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 330,
+   "id": "n7"
+  },
+  {
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 328,
+   "id": "n8"
+  },
+  {
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 302,
+   "id": "n9"
+  },
+  {
+   "title": "Frank Miller has died",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 293,
+   "id": "n10"
+  },
+  {
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 248,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Buffy by Freebuff",
+   "url": "https://www.producthunt.com/products/freebuff-2",
+   "desc": "Your 100% free, unlimited personal AI assistant Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Weave Code Max",
+   "url": "https://www.producthunt.com/products/weave",
+   "desc": "High-quality coding agent work for $10 / month Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Evals by Agnost AI",
+   "url": "https://www.producthunt.com/products/agnost-ai",
+   "desc": "Self-maintaining evals for your AI agents Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Loopback Inbox",
+   "url": "https://www.producthunt.com/products/loopback-inbox",
+   "desc": "One inbox for every agent you run Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "ProhostAI",
+   "url": "https://www.producthunt.com/products/prohostai",
+   "desc": "Chat with AI agents & people in group chats, channels + DMs Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Reflex Workflows",
+   "url": "https://www.producthunt.com/products/reflex-5",
+   "desc": "Build AI workflows into the software that runs your business Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Exaflop by Luminal",
+   "url": "https://www.producthunt.com/products/exaflop-by-luminal",
+   "desc": "Launch a swarm of coding agents that check their work. Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Cohere Transcribe 2",
+   "url": "https://www.producthunt.com/products/cohere-2",
+   "desc": "Top open-weight ASR with word timestamps and a 450M Nano Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "datasette 1.0a48",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "desc": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "desc": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "desc": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Earshot: speech to text that stays on your device",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "desc": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert W",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "url": "https://latent.space/p/apify/",
+   "desc": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "url": "https://latent.space/p/time-travel/",
+   "desc": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
