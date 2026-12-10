@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10 18:29",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 12
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 3
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 4
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 19
+  },
+  {
+   "name": "The Verge AI",
+   "count": 5
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh2",
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": "83,071",
+   "stars_today": "344 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "lang": "Python",
+   "stars": "68,961",
+   "stars_today": "1,573 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": "35,609",
+   "stars_today": "114 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "lang": "TypeScript",
+   "stars": "6,769",
+   "stars_today": "504 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars": "21,034",
+   "stars_today": "265 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "lang": "Python",
+   "stars": "10,156",
+   "stars_today": "264 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "rancher/rancher",
+   "url": "https://github.com/rancher/rancher",
+   "desc": "Complete container management platform",
+   "lang": "Go",
+   "stars": "26,426",
+   "stars_today": "169 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "XiaomingX/ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "lang": "CSS",
+   "stars": "10,430",
+   "stars_today": "232 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1094,
+   "id": "n0"
+  },
+  {
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 986,
+   "id": "n1"
+  },
+  {
+   "title": "After Oakland installed classroom air purifiers, kids missed less school",
+   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 606,
+   "id": "n2"
+  },
+  {
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 555,
+   "id": "n3"
+  },
+  {
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "url": "https://olo-desktop.com/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 443,
+   "id": "n4"
+  },
+  {
+   "title": "Ask HN: What are the best resources/examples for writing well?",
+   "url": "https://news.ycombinator.com/item?id=50820868",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 372,
+   "id": "n5"
+  },
+  {
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 341,
+   "id": "n6"
+  },
+  {
+   "title": "Run iOS 27 as an App on Android",
+   "url": "https://github.com/tiann/iDroid",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 281,
+   "id": "n7"
+  },
+  {
+   "title": "GPUI Has Its Own Repository",
+   "url": "https://zed.dev/blog/gpui-own-repository",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 250,
+   "id": "n8"
+  },
+  {
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 247,
+   "id": "n9"
+  },
+  {
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 229,
+   "id": "n10"
+  },
+  {
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 181,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Bond",
+   "url": "https://www.producthunt.com/products/bond-12",
+   "desc": "The AI manager for your work Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Kilo Desktop",
+   "url": "https://www.producthunt.com/products/kilocode",
+   "desc": "Run coding agents side by side in one window Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Spark",
+   "url": "https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61",
+   "desc": "Visual library for Mac Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "AI Search Console by Writesonic",
+   "url": "https://www.producthunt.com/products/writesonic-2",
+   "desc": "Search Console for ChatGPT: from mention to conversion Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Programmable Tooltip for Mac",
+   "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+   "desc": "Select text and instantly run any custom action you created Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Encore",
+   "url": "https://www.producthunt.com/products/encore-3",
+   "desc": "Let your agent ship to production in your own cloud Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "baton",
+   "url": "https://www.producthunt.com/products/baton-10",
+   "desc": "Keep coding when one Claude subscription runs out Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Laminary",
+   "url": "https://www.producthunt.com/products/laminary",
+   "desc": "Each team's AI sees pending, in progress, and complete code Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Quoting Claude Model 4",
+   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "desc": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and\nkeep the rest of th",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "PSF Fundraiser campaign for 2026",
+   "url": "https://simonwillison.net/2026/Dec/10/donate/",
+   "desc": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "desc": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "desc": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination wit",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+   "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+   "desc": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b5"
+  },
+  {
+   "title": "[AINews] Nano Banana 3: Editability is All You Need",
+   "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+   "desc": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
