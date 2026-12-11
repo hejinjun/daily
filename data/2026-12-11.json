@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11 19:36",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 15
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 4
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 2
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 7
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 12
+  },
+  {
+   "name": "The Verge AI",
+   "count": 7
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 8
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 1
+  }
+ ],
+ "github": [
+  {
+   "id": "gh1",
+   "title": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "lang": "JavaScript",
+   "stars": "84,410",
+   "stars_today": "453 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "lang": "TypeScript",
+   "stars": "92,618",
+   "stars_today": "673 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "KKKKhazix/khazix-skills",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+   "lang": "Python",
+   "stars": "23,310",
+   "stars_today": "175 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "forcedotcom/sf-skills",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "lang": "Python",
+   "stars": "1,439",
+   "stars_today": "213 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "MiniMax-AI/minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "lang": "TypeScript",
+   "stars": "3,194",
+   "stars_today": "413 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "MervinPraison/PraisonAI",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+   "lang": "Python",
+   "stars": "9,929",
+   "stars_today": "24 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "lang": "JavaScript",
+   "stars": "208,817",
+   "stars_today": "645 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "weave-os/router",
+   "url": "https://github.com/weave-os/router",
+   "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+   "lang": "Go",
+   "stars": "5,845",
+   "stars_today": "65 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "desc": "",
+   "lang": "Lua",
+   "stars": "2,030",
+   "stars_today": "12 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "zed-industries/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "lang": "Rust",
+   "stars": "5,041",
+   "stars_today": "1,078 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "New Danish social network Theta reaches 86k users in two days",
+   "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 951,
+   "id": "n0"
+  },
+  {
+   "title": "Evangelion UI",
+   "url": "https://www.ff.bio/ui/evangelion",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 778,
+   "id": "n1"
+  },
+  {
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 659,
+   "id": "n2"
+  },
+  {
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 647,
+   "id": "n3"
+  },
+  {
+   "title": "Attention really is all you need",
+   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 635,
+   "id": "n4"
+  },
+  {
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 527,
+   "id": "n5"
+  },
+  {
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 520,
+   "id": "n6"
+  },
+  {
+   "title": "Bring back netbooks please",
+   "url": "https://jetgirl.art/bring-back-netbooks-please/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 438,
+   "id": "n7"
+  },
+  {
+   "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+   "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 351,
+   "id": "n8"
+  },
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 303,
+   "id": "n9"
+  },
+  {
+   "title": "Grafana introduces open-weight models for Observability",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 301,
+   "id": "n10"
+  },
+  {
+   "title": "Visualizing code helps a lot",
+   "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 275,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Tacit Headphones",
+   "url": "https://www.producthunt.com/products/tacit-headphones",
+   "desc": "Headphones that turn silently mouthed words into AI prompts Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Lumo Code",
+   "url": "https://www.producthunt.com/products/proton-2",
+   "desc": "Private AI coding for your terminal Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Altertable.ai",
+   "url": "https://www.producthunt.com/products/altertable",
+   "desc": "The agentic platform that puts your company data to work Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Nico",
+   "url": "https://www.producthunt.com/products/nico-2",
+   "desc": "AI desktop buddy. Share your screen, talk about anything. Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "TouchBar Layers",
+   "url": "https://www.producthunt.com/products/touchbar-layers",
+   "desc": "Your Claude and Codex limits, live on the Touch Bar Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Pane",
+   "url": "https://www.producthunt.com/products/pane-3",
+   "desc": "Your data, as abstract art: a living wallpaper for Mac Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Claude Duet",
+   "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+   "desc": "Your AI coworker that spots what needs attention Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Superintendent",
+   "url": "https://www.producthunt.com/products/superintendent-app",
+   "desc": "SQL desktop app for you and your AI, for CSVs and databases Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "desc": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "desc": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the C",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "sqlite-utils 4.3",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "desc": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\\n  creature",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "url": "https://latent.space/p/lovable/",
+   "desc": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b5"
+  },
+  {
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "url": "https://latent.space/p/decision-models-security/",
+   "desc": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
