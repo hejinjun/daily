@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12 19:52",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 12
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 2
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 1
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 2
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 7
+  },
+  {
+   "name": "The Verge AI",
+   "count": 6
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 1
+  }
+ ],
+ "github": [
+  {
+   "id": "gh3",
+   "title": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "lang": "Go",
+   "stars": "38,518",
+   "stars_today": "1,501 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "CopilotKit/OpenBot",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "lang": "TypeScript",
+   "stars": "15,314",
+   "stars_today": "223 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": "270,830",
+   "stars_today": "336 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": "8,995",
+   "stars_today": "1,638 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1498,
+   "id": "n0"
+  },
+  {
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 459,
+   "id": "n1"
+  },
+  {
+   "title": "Portable Markdown – A PDF Alternative",
+   "url": "https://portablemarkdown.com",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 432,
+   "id": "n2"
+  },
+  {
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 424,
+   "id": "n3"
+  },
+  {
+   "title": "Jank is being renamed to ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 387,
+   "id": "n4"
+  },
+  {
+   "title": "Detecting unreported random number generation in scientific papers",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 346,
+   "id": "n5"
+  },
+  {
+   "title": "Cosmopolitan v5.0",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 314,
+   "id": "n6"
+  },
+  {
+   "title": "Radius",
+   "url": "https://earendil.com/posts/radius/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 296,
+   "id": "n7"
+  },
+  {
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 293,
+   "id": "n8"
+  },
+  {
+   "title": "Don McLean has died",
+   "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 277,
+   "id": "n9"
+  },
+  {
+   "title": "Show HN: I built a retro game console for my kids",
+   "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 276,
+   "id": "n10"
+  },
+  {
+   "title": "Crush v1.0",
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 243,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Amazon Trainium3SR",
+   "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+   "desc": "AWS's two-chip inference system for faster token output Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "SoloRiff",
+   "url": "https://www.producthunt.com/products/soloriff",
+   "desc": "AI sales agent that finds buyers, demos and closes Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "SnapDraw 2.0",
+   "url": "https://www.producthunt.com/products/snapdraw",
+   "desc": "Pin a screenshot on top and paste its path into your agent Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "PdfMaker",
+   "url": "https://www.producthunt.com/products/pdfmaker",
+   "desc": "Turn HTML and CSS into print-ready CMYK PDF/X files Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Plooi",
+   "url": "https://www.producthunt.com/products/plooi",
+   "desc": "SFTP, SSH, SQL, sync & backups for every server you manage Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Echoes",
+   "url": "https://www.producthunt.com/products/echoes-4",
+   "desc": "Call anyone, in any language, in a voice like yours Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Veinote",
+   "url": "https://www.producthunt.com/products/veinote",
+   "desc": "Write, record and co-write your songs in one place Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Zetdva",
+   "url": "https://www.producthunt.com/products/zetdva",
+   "desc": "Heart rate zones on the iPhone Lock Screen, no watch needed Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "desc": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "desc": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analys",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "datasette-graphql 3.2a0",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "desc": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Advice for new people in ML",
+   "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+   "desc": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b4"
+  },
+  {
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "desc": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "desc": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
