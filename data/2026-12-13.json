@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13 17:41",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 12
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 4
+  },
+  {
+   "name": "The Verge AI",
+   "count": 4
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 4
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 1
+  }
+ ],
+ "github": [],
+ "news": [
+  {
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 745,
+   "id": "n0"
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 557,
+   "id": "n1"
+  },
+  {
+   "title": "I found re-used images in Alzheimer's papers",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 525,
+   "id": "n2"
+  },
+  {
+   "title": "Ask HN: What are your favorite niche books?",
+   "url": "https://news.ycombinator.com/item?id=50865757",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 391,
+   "id": "n3"
+  },
+  {
+   "title": "The extended Riemann hypothesis",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 370,
+   "id": "n4"
+  },
+  {
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 339,
+   "id": "n5"
+  },
+  {
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 338,
+   "id": "n6"
+  },
+  {
+   "title": "Cat Petting Simulator",
+   "url": "https://pet-the-cat.pages.dev/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 294,
+   "id": "n7"
+  },
+  {
+   "title": "Critical security update in Home Assistant 2026.12.2",
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 230,
+   "id": "n8"
+  },
+  {
+   "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 218,
+   "id": "n9"
+  },
+  {
+   "title": "Installing PWA just became way easier",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 189,
+   "id": "n10"
+  },
+  {
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 130,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "BrewPing",
+   "url": "https://www.producthunt.com/products/brewping",
+   "desc": "Control coding agents from your phone over your LAN Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "SoftSync",
+   "url": "https://www.producthunt.com/products/softsync",
+   "desc": "The all-in-one AI CRM for growth Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Sitepeel",
+   "url": "https://www.producthunt.com/products/sitepeel",
+   "desc": "Copy any website's design, fonts, colors and assets Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Collections",
+   "url": "https://www.producthunt.com/products/collections-2",
+   "desc": "A private media library that makes zero network requests Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "LittlePost",
+   "url": "https://www.producthunt.com/products/littlepost",
+   "desc": "Talk to your phone, and a real photo postcard is mailed Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "LockView",
+   "url": "https://www.producthunt.com/products/lockview",
+   "desc": "Watch videos, browse the web and share apps on a locked Mac Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Gemini Transcribe 1 & Live 1",
+   "url": "https://www.producthunt.com/products/gemini-6",
+   "desc": "Google's speech-to-text for live calls and long recordings Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "WorkTada",
+   "url": "https://www.producthunt.com/products/worktada",
+   "desc": "Your free work portfolio Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "desc": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike d",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "desc": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of usin",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "desc": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "source": "Ahead of AI（Sebastian Raschka）",
+   "lang": "en",
+   "id": "b6"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
