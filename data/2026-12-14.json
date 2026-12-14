@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14 18:01",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 12
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 4
+  },
+  {
+   "name": "The Verge AI",
+   "count": 0
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 7
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 1
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": "39,765",
+   "stars_today": "1,059 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": "53,728",
+   "stars_today": "83 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "lang": "Rust",
+   "stars": "40,475",
+   "stars_today": "202 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "lang": "Python",
+   "stars": "49,220",
+   "stars_today": "67 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "antoniaci/blackbird",
+   "url": "https://github.com/antoniaci/blackbird",
+   "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+   "lang": "Python",
+   "stars": "11,130",
+   "stars_today": "67 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "lang": "Go",
+   "stars": "4,529",
+   "stars_today": "134 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 603,
+   "id": "n0"
+  },
+  {
+   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "url": "https://gravitylinux.org/blog/m4-release/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 546,
+   "id": "n1"
+  },
+  {
+   "title": "First steps on a new server",
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 532,
+   "id": "n2"
+  },
+  {
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 503,
+   "id": "n3"
+  },
+  {
+   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 410,
+   "id": "n4"
+  },
+  {
+   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 363,
+   "id": "n5"
+  },
+  {
+   "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+   "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 359,
+   "id": "n6"
+  },
+  {
+   "title": "Ask HN: Best podcasts of 2026?",
+   "url": "https://news.ycombinator.com/item?id=50876124",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 339,
+   "id": "n7"
+  },
+  {
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 300,
+   "id": "n8"
+  },
+  {
+   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 294,
+   "id": "n9"
+  },
+  {
+   "title": "Ask HN: What are you working on? (December 2026)",
+   "url": "https://news.ycombinator.com/item?id=50880426",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 279,
+   "id": "n10"
+  },
+  {
+   "title": "Google Fi adds Verizon as a second 5G network",
+   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 240,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Enio",
+   "url": "https://www.producthunt.com/products/enio",
+   "desc": "A local AI agent that does things on your computer Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Brandy",
+   "url": "https://www.producthunt.com/products/brandy-6",
+   "desc": "See what ChatGPT, Gemini and Perplexity say about you Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Jason AI GTM Harness",
+   "url": "https://www.producthunt.com/products/reply-io",
+   "desc": "A GTM team of nine specialists inside your AI agent Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Monid: Free Social API",
+   "url": "https://www.producthunt.com/products/monid",
+   "desc": "Scrape TikTok, YouTube, Reddit for free. Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Ralio",
+   "url": "https://www.producthunt.com/products/ralio",
+   "desc": "Guardrails, identity and audit for AI agent payments Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Filament",
+   "url": "https://www.producthunt.com/products/filament-3",
+   "desc": "The free group chat for friends and their agents Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "PixVerse V7",
+   "url": "https://www.producthunt.com/products/pixverse",
+   "desc": "A flagship AI video model for fast, precise production Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Google Antigravity v2.39.0",
+   "url": "https://www.producthunt.com/products/google-antigravity",
+   "desc": "Fork conversations and bring your own Gemini API key Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "desc": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a seq",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "desc": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "automatically verifying software via loops of agony",
+   "url": "https://ghuntley.com/agony/",
+   "desc": "In the Dune universe, the 'agony box' is a secret Bene Gesserit device that inflicts escalating, unbearable pain by inducing nerve-node pain without causing physical damage. In this blog post, I'll show you how to create your own agony box, which you can use to",
+   "source": "Geoffrey Huntley",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "Linear CEO on Why Software Factories Miss the Point | Karri Saarinen",
+   "url": "https://creatoreconomy.so/p/linears-ceo-on-why-software-factories-miss-the-point-karri-saarinen",
+   "desc": "Watch now (24 mins) | Why we’ve become far too focused on shipping 1,000+ PRs and building software factories instead of real customer value",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b12"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
