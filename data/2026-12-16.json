@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16 00:03",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 11
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 5
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 3
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 11
+  },
+  {
+   "name": "The Verge AI",
+   "count": 9
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 3
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 1
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "15,212",
+   "stars_today": "1,689 stars today"
+  },
+  {
+   "id": "gh1",
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "lang": "TypeScript",
+   "stars": "106,139",
+   "stars_today": "3,188 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "lang": "Rust",
+   "stars": "13,659",
+   "stars_today": "1,215 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": "338,279",
+   "stars_today": "589 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "347,938",
+   "stars_today": "904 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "danieldaeschle/rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "desc": "A fast, native Microsoft Teams chat client.",
+   "lang": "Rust",
+   "stars": "1,608",
+   "stars_today": "616 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": "8,977",
+   "stars_today": "62 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 2280,
+   "id": "n0"
+  },
+  {
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1578,
+   "id": "n1"
+  },
+  {
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 904,
+   "id": "n2"
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 790,
+   "id": "n3"
+  },
+  {
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "url": "https://status.hashicorp.com",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 690,
+   "id": "n4"
+  },
+  {
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 597,
+   "id": "n5"
+  },
+  {
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 507,
+   "id": "n6"
+  },
+  {
+   "title": "Technical Review at Oxide",
+   "url": "https://rfd.shared.oxide.computer/rfd/0801",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 462,
+   "id": "n7"
+  },
+  {
+   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 421,
+   "id": "n8"
+  },
+  {
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 387,
+   "id": "n9"
+  },
+  {
+   "title": "I got hacked and now treat local security with more care",
+   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 385,
+   "id": "n10"
+  },
+  {
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 295,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "CtrlOps 2.0",
+   "url": "https://www.producthunt.com/products/ctrlops",
+   "desc": "Manage Docker without typing commands Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Stoic Browser",
+   "url": "https://www.producthunt.com/products/stoic-browser",
+   "desc": "Browser where each agent gets its own signed-in workspace Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Sakana Code",
+   "url": "https://www.producthunt.com/products/sakana-fugu",
+   "desc": "A coding agent built for Sakana Fugu Max Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Klex Bots",
+   "url": "https://www.producthunt.com/products/klex-bots",
+   "desc": "Open Source AI Teammates for your Business Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Nekt",
+   "url": "https://www.producthunt.com/products/nekt",
+   "desc": "Context platform for AI agents through a single MCP Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "MailCheap",
+   "url": "https://www.producthunt.com/products/mailcheap-3",
+   "desc": "Run your newsletter 83% cheaper than beehiiv Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "TurnShift",
+   "url": "https://www.producthunt.com/products/turnshift",
+   "desc": "Google Calendar, for teams Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Cloudflare Clef 2",
+   "url": "https://www.producthunt.com/products/cloudflare",
+   "desc": "A more accurate decision model, now on Workers AI Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "desc": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Quoting Sarah Drasner",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "desc": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge comp",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "sqlite-utils 4.4",
+   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "desc": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Can you trust Hugging Face downloads as a metric of success?",
+   "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+   "desc": "+ a constant acceleration in local model adoption across 2026.",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b4"
+  },
+  {
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "desc": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b5"
+  },
+  {
+   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "desc": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b9"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
