@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17 10:31",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 12
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 4
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 4
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 5
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 20
+  },
+  {
+   "name": "The Verge AI",
+   "count": 10
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 8
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 3
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 1
+  }
+ ],
+ "github": [
+  {
+   "id": "gh3",
+   "title": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": "71,409",
+   "stars_today": "753 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "Zaneris/passenger",
+   "url": "https://github.com/Zaneris/passenger",
+   "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "lang": "C#",
+   "stars": "1,917",
+   "stars_today": "523 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "jamwithai/production-agentic-rag-course",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "desc": "",
+   "lang": "Python",
+   "stars": "10,939",
+   "stars_today": "173 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "vllm-project/vllm-ascend",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "lang": "Python",
+   "stars": "3,379",
+   "stars_today": "6 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "lang": "Go",
+   "stars": "40,521",
+   "stars_today": "48 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "gofiber/fiber",
+   "url": "https://github.com/gofiber/fiber",
+   "desc": "⚡️ Express inspired web framework written in Go",
+   "lang": "Go",
+   "stars": "40,716",
+   "stars_today": "33 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "The end of Anna's Archive",
+   "url": "https://annas-archive.gl/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 2413,
+   "id": "n0"
+  },
+  {
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 976,
+   "id": "n1"
+  },
+  {
+   "title": "Own Your Phone",
+   "url": "https://www.ownyourphone.org/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 720,
+   "id": "n2"
+  },
+  {
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 644,
+   "id": "n3"
+  },
+  {
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 440,
+   "id": "n4"
+  },
+  {
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 434,
+   "id": "n5"
+  },
+  {
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 429,
+   "id": "n6"
+  },
+  {
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 383,
+   "id": "n7"
+  },
+  {
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 355,
+   "id": "n8"
+  },
+  {
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 341,
+   "id": "n9"
+  },
+  {
+   "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+   "url": "https://blog.ui.com/article/introducing-unifi-remote",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 283,
+   "id": "n10"
+  },
+  {
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 273,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph1",
+   "title": "Sunflower",
+   "url": "https://www.producthunt.com/products/sunflower-3",
+   "desc": "A calm inbox that works, for you Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Insta360 Toast",
+   "url": "https://www.producthunt.com/products/insta-360",
+   "desc": "A tiny color E Ink photo frame you can update from anywhere Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Motionmallow",
+   "url": "https://www.producthunt.com/products/motionmallow",
+   "desc": "The video editor for people who hate editing Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "AIDesigner Desktop",
+   "url": "https://www.producthunt.com/products/aidesigner",
+   "desc": "A design canvas your AI agents can work on Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Blip AI for Linux",
+   "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+   "desc": "Speech-to-text that works in every Linux app Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Opendive",
+   "url": "https://www.producthunt.com/products/opendive-2",
+   "desc": "Open-source Skydive alternative for Windows and macOS Discussion | Link"
+  },
+  {
+   "id": "ph8",
+   "title": "viewtower.ai",
+   "url": "https://www.producthunt.com/products/viewtower-ai",
+   "desc": "Manage and Sync AI Agent Skills across your team and agents. Discussion | Link"
+  },
+  {
+   "id": "ph10",
+   "title": "Tempo",
+   "url": "https://www.producthunt.com/products/tempo-labs",
+   "desc": "A design canvas that works with production code Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "desc": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configur",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette-enrichments 0.7a0",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "desc": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, i",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "xkcd 3338: Internet Friends",
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "desc": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "California Brown Pelican",
+   "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+   "desc": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International B",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "url": "https://latent.space/p/dyno/",
+   "desc": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b9"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
