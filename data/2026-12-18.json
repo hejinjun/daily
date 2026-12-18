@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18 09:32",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 11
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 2
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 2
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 5
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 20
+  },
+  {
+   "name": "The Verge AI",
+   "count": 9
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 3
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh3",
+   "title": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": "5,978",
+   "stars_today": "265 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "lang": "Python",
+   "stars": "65,351",
+   "stars_today": "218 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1843,
+   "id": "n0"
+  },
+  {
+   "title": "Own Your Phone",
+   "url": "https://www.ownyourphone.org/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1741,
+   "id": "n1"
+  },
+  {
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1256,
+   "id": "n2"
+  },
+  {
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 942,
+   "id": "n3"
+  },
+  {
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 803,
+   "id": "n4"
+  },
+  {
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 627,
+   "id": "n5"
+  },
+  {
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 482,
+   "id": "n6"
+  },
+  {
+   "title": "Reflections on xkcd's “Internet Friends”",
+   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 428,
+   "id": "n7"
+  },
+  {
+   "title": "Unshredding the Epstein Files",
+   "url": "https://thijs.net/posts/epstein-files-unshredded",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 415,
+   "id": "n8"
+  },
+  {
+   "title": "Google Search now forcing login after 30 results",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 363,
+   "id": "n9"
+  },
+  {
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 320,
+   "id": "n10"
+  },
+  {
+   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 269,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Clueso AI",
+   "url": "https://www.producthunt.com/products/clueso",
+   "desc": "Edit any video by chatting Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Bug Scouts",
+   "url": "https://www.producthunt.com/products/qa-tech",
+   "desc": "Agents map every user journey and hunt for hidden bugs Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Bezelcut",
+   "url": "https://www.producthunt.com/products/bezelcut",
+   "desc": "Turn any app screen recording into a 3D demo video on Mac Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Maptera",
+   "url": "https://www.producthunt.com/products/maptera",
+   "desc": "A map of places chosen by people you trust Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Metergraph Fine Tuned Models",
+   "url": "https://www.producthunt.com/products/metergraph",
+   "desc": "Fine-tune open-weight models on your production traces Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Tonen",
+   "url": "https://www.producthunt.com/products/tonen",
+   "desc": "Comments directly on your websites and prototypes Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Aina Ring",
+   "url": "https://www.producthunt.com/products/dune-4",
+   "desc": "AI ring that knows what you need. Control apps, agents, Mac. Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "LayerPx",
+   "url": "https://www.producthunt.com/products/layer-4",
+   "desc": "From messy ideas to a plan tree for solo or team work Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Quoting Gilad Edelman",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "desc": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "UK mountains in the Grand Canyon",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "desc": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. T",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "desc": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "datasette-enrichments-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "desc": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library w",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "desc": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b9"
+  },
+  {
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "url": "https://latent.space/p/langchain-agents/",
+   "desc": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b10"
+  },
+  {
+   "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+   "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+   "desc": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b11"
+  },
+  {
+   "title": "How I Got 9M+ Views Making Beautiful Games and Short Films with AI | Kevin Ngo",
+   "url": "https://creatoreconomy.so/p/9m-views-making-ai-games-and-films-kevin-ngo",
+   "desc": "Kevin’s creations have been featured by Anthropic and OpenAI. In this guest post, he shares exactly how he made a 90s cartoon tower defense game, a Dark Souls game, and an animated dinosaur short",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b13"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
