@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19 09:24",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 13
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 8
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 4
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 19
+  },
+  {
+   "name": "The Verge AI",
+   "count": 9
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 6
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh1",
+   "title": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": "4,048",
+   "stars_today": "677 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "php/php-src",
+   "url": "https://github.com/php/php-src",
+   "desc": "The PHP Interpreter",
+   "lang": "C",
+   "stars": "41,986",
+   "stars_today": "24 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "unitycatalog/unitycatalog",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "desc": "Open, Multi-modal Catalog for Data & AI",
+   "lang": "Java",
+   "stars": "4,027",
+   "stars_today": "68 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": "10,578",
+   "stars_today": "24 stars today"
+  },
+  {
+   "id": "gh12",
+   "title": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "lang": "Python",
+   "stars": "3,829",
+   "stars_today": "38 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Long Live Anna's Archive",
+   "url": "https://murugappan.com/long-live-annas-archive/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1136,
+   "id": "n0"
+  },
+  {
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 860,
+   "id": "n1"
+  },
+  {
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 604,
+   "id": "n2"
+  },
+  {
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 571,
+   "id": "n3"
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 481,
+   "id": "n4"
+  },
+  {
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 396,
+   "id": "n5"
+  },
+  {
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 350,
+   "id": "n6"
+  },
+  {
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "url": "https://news.ycombinator.com/item?id=50950472",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 325,
+   "id": "n7"
+  },
+  {
+   "title": "Muse Glimmer 1.5",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 283,
+   "id": "n8"
+  },
+  {
+   "title": "The Future of Libjpeg-Turbo",
+   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 249,
+   "id": "n9"
+  },
+  {
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "url": "https://portwatch-vi.xyz/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 207,
+   "id": "n10"
+  },
+  {
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 202,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Swytchcode Agent Policies",
+   "url": "https://www.producthunt.com/products/swytchcode",
+   "desc": "Control how AI agents access and execute APIs Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Copostr",
+   "url": "https://www.producthunt.com/products/copostr",
+   "desc": "Get a ton of content scheduled, from one AI interview Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "FeatureTape",
+   "url": "https://www.producthunt.com/products/featuretape",
+   "desc": "Automate your products videos with prompts E2E! Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Murshid Browser",
+   "url": "https://www.producthunt.com/products/murshid-browser",
+   "desc": "An open-source Arc alternative with WebBrain AI in ⌘T Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Hintora",
+   "url": "https://www.producthunt.com/products/hintora",
+   "desc": "Talk on facetime with an AI that can see your screen Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Infinomni",
+   "url": "https://www.producthunt.com/products/infinomni",
+   "desc": "Easily create and edit realistic 3D simulation environments Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "FindMeProfit",
+   "url": "https://www.producthunt.com/products/findmeprofit",
+   "desc": "Your second set of eyes at every garage sale. Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Vaultite",
+   "url": "https://www.producthunt.com/products/vaultite",
+   "desc": "An knowledge base that you and all your AIs write together Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "desc": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open dat",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette-import-from-url 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "desc": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "datasette-open-data-search 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "desc": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "desc": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "url": "https://latent.space/p/databricks-unity-ontology/",
+   "desc": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b8"
+  },
+  {
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "url": "https://latent.space/p/atlassian/",
+   "desc": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b9"
+  },
+  {
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "url": "https://latent.space/p/ainews-claude-conjectures/",
+   "desc": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b10"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
