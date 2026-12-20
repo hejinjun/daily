@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20 09:05",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 14
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 6
+  },
+  {
+   "name": "The Verge AI",
+   "count": 5
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 8
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 3
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": "2,961",
+   "stars_today": "351 stars today"
+  },
+  {
+   "id": "gh2",
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": "52,163",
+   "stars_today": "91 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "lang": "JavaScript",
+   "stars": "464",
+   "stars_today": "21 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "353,070",
+   "stars_today": "1,170 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "lang": "C",
+   "stars": "24,865",
+   "stars_today": "77 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "lang": "Python",
+   "stars": "15,754",
+   "stars_today": "299 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "seemoo-lab/openhaystack",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+   "lang": "Swift",
+   "stars": "14,963",
+   "stars_today": "128 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "desc": "High performance self-hosted photo and video management solution.",
+   "lang": "TypeScript",
+   "stars": "122,329",
+   "stars_today": "165 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": "40,714",
+   "stars_today": "78 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1961,
+   "id": "n0"
+  },
+  {
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1650,
+   "id": "n1"
+  },
+  {
+   "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+   "url": "https://news.ycombinator.com/item?id=50962809",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1076,
+   "id": "n2"
+  },
+  {
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1026,
+   "id": "n3"
+  },
+  {
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 380,
+   "id": "n4"
+  },
+  {
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 313,
+   "id": "n5"
+  },
+  {
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 255,
+   "id": "n6"
+  },
+  {
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 180,
+   "id": "n7"
+  },
+  {
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 177,
+   "id": "n8"
+  },
+  {
+   "title": "City Wikis could make the internet kinda fun again",
+   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 148,
+   "id": "n9"
+  },
+  {
+   "title": "Brilliant computer chip Diné weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 129,
+   "id": "n10"
+  },
+  {
+   "title": "Notes from atop the A.I. summit",
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 124,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "polystatus.dev",
+   "url": "https://www.producthunt.com/products/polylane",
+   "desc": "A free status page for your site in seconds Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Perplexity for Engineering",
+   "url": "https://www.producthunt.com/products/perplexity-ai",
+   "desc": "The coding agent that switches models mid-task Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "ElevenLabs Voice Changer v2",
+   "url": "https://www.producthunt.com/products/elevenlabs",
+   "desc": "Swap your voice but keep your emotion and timing Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Wring 2.0",
+   "url": "https://www.producthunt.com/products/wring",
+   "desc": "Redact secrets before you paste into AI, offline on your Mac Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Muse Realtime Voice",
+   "url": "https://www.producthunt.com/products/meta-ai",
+   "desc": "Meta's real-time voice model with 200+ preset voices Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "HeyGen Identity Vault",
+   "url": "https://www.producthunt.com/products/heygen",
+   "desc": "Protect your likeness from unauthorized AI avatar creation Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Agentrail",
+   "url": "https://www.producthunt.com/products/agentrail-2",
+   "desc": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "DeepSeek-V4.1-Flash-1214",
+   "url": "https://www.producthunt.com/products/deepseek",
+   "desc": "Open-weight 1M-context model with parallel tool execution Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "desc": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "desc": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities a",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "desc": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b4"
+  },
+  {
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "desc": "December 2026 LLM Research Roundup",
+   "source": "Ahead of AI（Sebastian Raschka）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+   "desc": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b9"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
