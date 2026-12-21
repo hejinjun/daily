@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21 09:20",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 14
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 6
+  },
+  {
+   "name": "The Verge AI",
+   "count": 3
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 3
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh3",
+   "title": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "lang": "TypeScript",
+   "stars": "23,354",
+   "stars_today": "57 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": "23,072",
+   "stars_today": "180 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "google-research/harness2",
+   "url": "https://github.com/google-research/harness2",
+   "desc": "",
+   "lang": "Python",
+   "stars": "30,929",
+   "stars_today": "352 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "SnailSploit/Claude-Red",
+   "url": "https://github.com/SnailSploit/Claude-Red",
+   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+   "lang": "Python",
+   "stars": "12,972",
+   "stars_today": "188 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "lang": "TypeScript",
+   "stars": "2,973",
+   "stars_today": "511 stars today"
+  },
+  {
+   "id": "gh12",
+   "title": "ZigZagBoi1/V14.00-v14.23-Research",
+   "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+   "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+   "lang": "Assembly",
+   "stars": "942",
+   "stars_today": "42 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "lang": "Python",
+   "stars": "131,533",
+   "stars_today": "659 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1384,
+   "id": "n0"
+  },
+  {
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 543,
+   "id": "n1"
+  },
+  {
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 435,
+   "id": "n2"
+  },
+  {
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 415,
+   "id": "n3"
+  },
+  {
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 371,
+   "id": "n4"
+  },
+  {
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 334,
+   "id": "n5"
+  },
+  {
+   "title": "We Still Need to Memorise",
+   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 308,
+   "id": "n6"
+  },
+  {
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 251,
+   "id": "n7"
+  },
+  {
+   "title": "40C3 – Schedule Calendar",
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 222,
+   "id": "n8"
+  },
+  {
+   "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 215,
+   "id": "n9"
+  },
+  {
+   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+   "url": "https://mightycamera.com/pro",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 207,
+   "id": "n10"
+  },
+  {
+   "title": "Rome: Rise and Fall – A new C64 strategy game",
+   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 188,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "ZizkaDB",
+   "url": "https://www.producthunt.com/products/zizka-ai",
+   "desc": "Open-source compliance database for AI agents Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Boop Diary",
+   "url": "https://www.producthunt.com/products/boop-diary",
+   "desc": "A doodle diary that draws your days for you Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Fish Audio Realtime1-Mini",
+   "url": "https://www.producthunt.com/products/fish-speech",
+   "desc": "Open-weight full-duplex voice agent with 77 ms latency Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Rebound Mixtape",
+   "url": "https://www.producthunt.com/products/rebound-mixtape",
+   "desc": "Make a mixtape for someone, or for the whole world Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "FolderKlick",
+   "url": "https://www.producthunt.com/products/folderklick",
+   "desc": "Click a Finder window and your save dialog jumps there Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Hue",
+   "url": "https://www.producthunt.com/products/hue-5",
+   "desc": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "NotchOne",
+   "url": "https://www.producthunt.com/products/notchone",
+   "desc": "Your Mac's notch, for coding agents and everyday tools Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Perch",
+   "url": "https://www.producthunt.com/products/perch-15",
+   "desc": "Your AI coding agents, in the Mac notch Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "desc": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convol",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
+   "url": "https://creatoreconomy.so/p/claude-duet-10-favorite-use-cases-karan-ahuja",
+   "desc": "Watch now (38 mins) | A live demo of the actual Duet channels that Karan uses at Anthropic and in his personal life, plus how the team built Duet using Duet and what’s next",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b12"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
