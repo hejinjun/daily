@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22 11:21",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 5
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 2
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 16
+  },
+  {
+   "name": "The Verge AI",
+   "count": 6
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 2
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 3
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 4
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh7",
+   "title": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "lang": "Python",
+   "stars": "11,994",
+   "stars_today": "678 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "scenario-labs/skills",
+   "url": "https://github.com/scenario-labs/skills",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "lang": "Python",
+   "stars": "5,754",
+   "stars_today": "115 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "lang": "JavaScript",
+   "stars": "326,376",
+   "stars_today": "616 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "HuskerMinion/techo5",
+   "url": "https://github.com/HuskerMinion/techo5",
+   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "lang": "Go",
+   "stars": "1,776",
+   "stars_today": "159 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": "11,690",
+   "stars_today": "396 stars today"
+  },
+  {
+   "id": "gh14",
+   "title": "ZhuLinsen/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "lang": "Python",
+   "stars": "78,234",
+   "stars_today": "137 stars today"
+  },
+  {
+   "id": "gh15",
+   "title": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "lang": "HTML",
+   "stars": "12,549",
+   "stars_today": "505 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1031,
+   "id": "n0"
+  },
+  {
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1018,
+   "id": "n1"
+  },
+  {
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 725,
+   "id": "n2"
+  },
+  {
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 711,
+   "id": "n3"
+  },
+  {
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 561,
+   "id": "n4"
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 504,
+   "id": "n5"
+  },
+  {
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 396,
+   "id": "n6"
+  },
+  {
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 342,
+   "id": "n7"
+  },
+  {
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 333,
+   "id": "n8"
+  },
+  {
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 284,
+   "id": "n9"
+  },
+  {
+   "title": "Darktable 5.8",
+   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 278,
+   "id": "n10"
+  },
+  {
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 175,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Lake Browser",
+   "url": "https://www.producthunt.com/products/lake-browser",
+   "desc": "Private iPhone browser where your data + AI stays on device Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "A1152 Mouse Performance",
+   "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+   "desc": "Bring your 20-year-old wired Apple Mouse up to speed Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "WhatsUp",
+   "url": "https://www.producthunt.com/products/whatsup",
+   "desc": "Find the AI agent making your Mac run hot Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Raycast Agents",
+   "url": "https://www.producthunt.com/products/raycast",
+   "desc": "Run Claude Code and Codex in one Mac app Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Tembo Bots",
+   "url": "https://www.producthunt.com/products/tembo-bots",
+   "desc": "Hire AI teammates that own whole jobs, like QA or on-call Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "OpenWaka",
+   "url": "https://www.producthunt.com/products/openwaka",
+   "desc": "An open-source AI employee for your whole team Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Add to Sheets for Chrome",
+   "url": "https://www.producthunt.com/products/add-to-sheets",
+   "desc": "Save to Google Sheets without switching tabs Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "SEO MCP by Screpy",
+   "url": "https://www.producthunt.com/products/screpy",
+   "desc": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "desc": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "desc": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "desc": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populat",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+   "desc": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+   "source": "Ahead of AI（Sebastian Raschka）",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+   "desc": "Hi, I’m Sebastian Raschka.",
+   "source": "Ahead of AI（Sebastian Raschka）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "Machines I Built in My Sleep",
+   "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "desc": "Led by Opus 5.6, things are changing fast",
+   "source": "One Useful Thing（Ethan Mollick）",
+   "lang": "en",
+   "id": "b9"
+  },
+  {
+   "title": "Why the Anthropic Ralph plugin sucks (use a bash loop instead)",
+   "url": "https://www.aihero.dev/why-the-anthropic-ralph-plugin-sucks",
+   "desc": "Discover why the Anthropic Ralph plugin degrades AI performance by filling up context windows. Learn why bash loops keep Claude in the smart zone instead.",
+   "source": "Matt Pocock（AI Hero）",
+   "lang": "en",
+   "id": "b10"
+  },
+  {
+   "title": "Your App Is Only As Good As Its Evals",
+   "url": "https://www.aihero.dev/what-are-evals",
+   "desc": "How do you know if your AI application is hallucinating? How do you ensure it's outputting what you want it to? Evals are the answer.",
+   "source": "Matt Pocock（AI Hero）",
+   "lang": "en",
+   "id": "b11"
+  },
+  {
+   "title": "Tracer Bullets: Keeping AI Slop Under Control",
+   "url": "https://www.aihero.dev/tracer-bullets",
+   "desc": "Learn how tracer bullets can help you control AI code quality by building small, end-to-end features and getting feedback early instead of bloated solutions.",
+   "source": "Matt Pocock（AI Hero）",
+   "lang": "en",
+   "id": "b12"
+  },
+  {
+   "title": "11 Tips For AI Coding With Ralph Wiggum",
+   "url": "https://www.aihero.dev/tips-for-ai-coding-with-ralph-wiggum",
+   "desc": "Run AI coding tools in autonomous loops with Ralph Wiggum. 11 tips for AFK coding: scope, progress tracking, feedback loops, and shipping code while you sleep.",
+   "source": "Matt Pocock（AI Hero）",
+   "lang": "en",
+   "id": "b13"
+  },
+  {
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "desc": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b14"
+  },
+  {
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "desc": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b15"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
