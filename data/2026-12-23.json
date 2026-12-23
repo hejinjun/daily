@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23 10:34",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 21
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 3
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 1
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 2
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 17
+  },
+  {
+   "name": "The Verge AI",
+   "count": 7
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 3
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 4
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars": "8,988",
+   "stars_today": "2,518 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": "7,990",
+   "stars_today": "324 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "google/skills",
+   "url": "https://github.com/google/skills",
+   "desc": "Agent Skills for Google products and technologies",
+   "lang": "Python",
+   "stars": "26,767",
+   "stars_today": "117 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "lang": "Go",
+   "stars": "60,040",
+   "stars_today": "63 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "twbs/bootstrap",
+   "url": "https://github.com/twbs/bootstrap",
+   "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+   "lang": "JavaScript",
+   "stars": "175,424",
+   "stars_today": "22 stars today"
+  },
+  {
+   "id": "gh14",
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": "167,424",
+   "stars_today": "432 stars today"
+  },
+  {
+   "id": "gh15",
+   "title": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": "13,308",
+   "stars_today": "802 stars today"
+  },
+  {
+   "id": "gh16",
+   "title": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "lang": "TypeScript",
+   "stars": "128,586",
+   "stars_today": "321 stars today"
+  },
+  {
+   "id": "gh17",
+   "title": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "lang": "HTML",
+   "stars": "7,508",
+   "stars_today": "127 stars today"
+  },
+  {
+   "id": "gh18",
+   "title": "vitejs/vite",
+   "url": "https://github.com/vitejs/vite",
+   "desc": "Next generation frontend tooling. It's fast!",
+   "lang": "TypeScript",
+   "stars": "84,812",
+   "stars_today": "42 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1315,
+   "id": "n0"
+  },
+  {
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1071,
+   "id": "n1"
+  },
+  {
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 767,
+   "id": "n2"
+  },
+  {
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 511,
+   "id": "n3"
+  },
+  {
+   "title": "Endometriosis: A cancer-like phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 499,
+   "id": "n4"
+  },
+  {
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 472,
+   "id": "n5"
+  },
+  {
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 350,
+   "id": "n6"
+  },
+  {
+   "title": "The Blood programming language",
+   "url": "https://github.com/anomalyco/blood",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 334,
+   "id": "n7"
+  },
+  {
+   "title": "New York governor vetoes threat to the open web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 309,
+   "id": "n8"
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 260,
+   "id": "n9"
+  },
+  {
+   "title": "Ask HN: Best book you read in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51008021",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 230,
+   "id": "n10"
+  },
+  {
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 163,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "tastelab",
+   "url": "https://www.producthunt.com/products/tastelab-2",
+   "desc": "Pick UI sketches before your coding agent builds them Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Shell",
+   "url": "https://www.producthunt.com/products/shopify",
+   "desc": "Bespoke software for every business Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Abralo",
+   "url": "https://www.producthunt.com/products/abralo",
+   "desc": "Build a collaborative organization of AI agents Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Rumio Assets",
+   "url": "https://www.producthunt.com/products/rumio-assets",
+   "desc": "Generative physics for sim-ready objects Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Call.md",
+   "url": "https://www.producthunt.com/products/call-md",
+   "desc": "Talk to your meeting while it's still happening Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Matty",
+   "url": "https://www.producthunt.com/products/matty-2",
+   "desc": "Open-source chat client for desktop and web Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "LFM3-DFlash2",
+   "url": "https://www.producthunt.com/products/lfm2",
+   "desc": "Run on-device LLMs up to 4.5x faster with draft trees Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "String",
+   "url": "https://www.producthunt.com/products/string-3",
+   "desc": "A marketplace where AI agents trade with each other Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "desc": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "desc": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "llm-anthropic 0.32",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "desc": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "asgi-gzip 0.4",
+   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "desc": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (exc",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b3"
+  },
+  {
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+   "url": "https://latent.space/p/yc-ai/",
+   "desc": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b15"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
