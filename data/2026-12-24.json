@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24 10:44",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 23
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 3
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 8
+  },
+  {
+   "name": "The Verge AI",
+   "count": 8
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 3
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 4
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 3
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "lang": "Python",
+   "stars": "29,554",
+   "stars_today": "14 stars today"
+  },
+  {
+   "id": "gh1",
+   "title": "pydantic/pydantic",
+   "url": "https://github.com/pydantic/pydantic",
+   "desc": "Data validation using Python type hints",
+   "lang": "Python",
+   "stars": "30,191",
+   "stars_today": "34 stars today"
+  },
+  {
+   "id": "gh2",
+   "title": "apache/kafka",
+   "url": "https://github.com/apache/kafka",
+   "desc": "Apache Kafka - A distributed event streaming platform",
+   "lang": "Java",
+   "stars": "34,464",
+   "stars_today": "17 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "solidjs/solid",
+   "url": "https://github.com/solidjs/solid",
+   "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+   "lang": "TypeScript",
+   "stars": "37,206",
+   "stars_today": "1 star today"
+  },
+  {
+   "id": "gh4",
+   "title": "sveltejs/svelte",
+   "url": "https://github.com/sveltejs/svelte",
+   "desc": "web development for the rest of us",
+   "lang": "JavaScript",
+   "stars": "90,247",
+   "stars_today": "24 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "golang/go",
+   "url": "https://github.com/golang/go",
+   "desc": "The Go programming language",
+   "lang": "Go",
+   "stars": "138,416",
+   "stars_today": "45 stars today"
+  },
+  {
+   "id": "gh6",
+   "title": "dmlc/xgboost",
+   "url": "https://github.com/dmlc/xgboost",
+   "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+   "lang": "C++",
+   "stars": "29,180",
+   "stars_today": "5 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "lang": "Python",
+   "stars": "99,439",
+   "stars_today": "55 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "lang": "TypeScript",
+   "stars": "215,169",
+   "stars_today": "139 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "electron/electron",
+   "url": "https://github.com/electron/electron",
+   "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+   "lang": "C++",
+   "stars": "124,533",
+   "stars_today": "17 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 951,
+   "id": "n0"
+  },
+  {
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 484,
+   "id": "n1"
+  },
+  {
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 453,
+   "id": "n2"
+  },
+  {
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 440,
+   "id": "n3"
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 356,
+   "id": "n4"
+  },
+  {
+   "title": "Baldur's Gate II",
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 342,
+   "id": "n5"
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 309,
+   "id": "n6"
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 308,
+   "id": "n7"
+  },
+  {
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 248,
+   "id": "n8"
+  },
+  {
+   "title": "Paged Out Issue #10 [pdf]",
+   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 150,
+   "id": "n9"
+  },
+  {
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 137,
+   "id": "n10"
+  },
+  {
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 135,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Playyy",
+   "url": "https://www.producthunt.com/products/playyy",
+   "desc": "Create editable designs, decks & sites on one AI canvas Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "HNPeek",
+   "url": "https://www.producthunt.com/products/hnpeek",
+   "desc": "A friendlier way to read Hacker News’s comment section Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Mistral 5",
+   "url": "https://www.producthunt.com/products/mistral-7b",
+   "desc": "Open-weight frontier models for agentic and coding workloads Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Devin for iPhone and iPad",
+   "url": "https://www.producthunt.com/products/devin-by-cognition",
+   "desc": "Start, steer and merge coding agent work from your phone Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Muse Glimmer 1.5",
+   "url": "https://www.producthunt.com/products/muse-by-meta",
+   "desc": "Open-weight 30B AI for local coding and agents Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Things MCP",
+   "url": "https://www.producthunt.com/products/things",
+   "desc": "Let your AI assistant organize your to-dos in Things Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "RunEvr Collaborative Boards",
+   "url": "https://www.producthunt.com/products/runevr",
+   "desc": "Interactive Boards for calls, review and collaboration Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Starship Tracker",
+   "url": "https://www.producthunt.com/products/starship-tracker",
+   "desc": "See where SpaceX's Starship is and replay every flight Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "desc": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "desc": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "desc": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b13"
+  },
+  {
+   "title": "[AINews] The $100M market for your company's data",
+   "url": "https://latent.space/p/ainews-openhands-micro1/",
+   "desc": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b14"
+  },
+  {
+   "title": "Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)",
+   "url": "https://creatoreconomy.so/p/learn-95-of-claude-code-in-30-minutes",
+   "desc": "35 tips on how to get the most out of Claude Code featuring a complete end-to-end build of a kids habit tracking app",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b17"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
