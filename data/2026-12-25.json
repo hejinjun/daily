@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25 10:38",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 18
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 7
+  },
+  {
+   "name": "The Verge AI",
+   "count": 6
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 10
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 3
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 4
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh1",
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "lang": "JavaScript",
+   "stars": "9,472",
+   "stars_today": "560 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": "211,084",
+   "stars_today": "3,035 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "f/prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "lang": "MDX",
+   "stars": "181,179",
+   "stars_today": "127 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars": "101,989",
+   "stars_today": "450 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "lang": "Python",
+   "stars": "65,796",
+   "stars_today": "75 stars today"
+  },
+  {
+   "id": "gh12",
+   "title": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "desc": "Public repository for Agent Skills",
+   "lang": "Python",
+   "stars": "211,931",
+   "stars_today": "414 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "lang": "TypeScript",
+   "stars": "111,097",
+   "stars_today": "1,051 stars today"
+  },
+  {
+   "id": "gh14",
+   "title": "anthropics/sandbox-runtime",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "lang": "TypeScript",
+   "stars": "8,411",
+   "stars_today": "435 stars today"
+  },
+  {
+   "id": "gh15",
+   "title": "pydantic/monty",
+   "url": "https://github.com/pydantic/monty",
+   "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+   "lang": "Rust",
+   "stars": "9,889",
+   "stars_today": "118 stars today"
+  },
+  {
+   "id": "gh16",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": "17,051",
+   "stars_today": "361 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1348,
+   "id": "n0"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1098,
+   "id": "n1"
+  },
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1077,
+   "id": "n2"
+  },
+  {
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 889,
+   "id": "n3"
+  },
+  {
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 738,
+   "id": "n4"
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 691,
+   "id": "n5"
+  },
+  {
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 421,
+   "id": "n6"
+  },
+  {
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 339,
+   "id": "n7"
+  },
+  {
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 226,
+   "id": "n8"
+  },
+  {
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 216,
+   "id": "n9"
+  },
+  {
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 200,
+   "id": "n10"
+  },
+  {
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 189,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "n8n Werk",
+   "url": "https://www.producthunt.com/products/n8n-io",
+   "desc": "Run coding agents and bots in one open-source workspace Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "ChatGPT Dot for Meetings",
+   "url": "https://www.producthunt.com/products/openai",
+   "desc": "An AI meeting assistant that acts on your next steps Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Prismfold",
+   "url": "https://www.producthunt.com/products/prismfold",
+   "desc": "A kaleidoscope camera you play by folding your iPhone Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Railway Express",
+   "url": "https://www.producthunt.com/products/railway-2",
+   "desc": "Give every coding agent its own copy of your cloud stack Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "PlainReq",
+   "url": "https://www.producthunt.com/products/plainreq",
+   "desc": "Local Git-native .http API client for VS Code & Cursor Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Roblox Build",
+   "url": "https://www.producthunt.com/products/roblox",
+   "desc": "Describe a game and Roblox builds it, right on your phone Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Stream My Drone",
+   "url": "https://www.producthunt.com/products/dji-live-bridge",
+   "desc": "Live stream your DJI drone from your phone, no computer Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Flights by The Weather Channel",
+   "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+   "desc": "Know why your flight is late, not only that it is Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "desc": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "url": "https://latent.space/p/greptile/",
+   "desc": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b13"
+  },
+  {
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "url": "https://latent.space/p/ainews-agent-oversight/",
+   "desc": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b14"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
