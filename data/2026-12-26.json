@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26 10:24",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 15
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 4
+  },
+  {
+   "name": "The Verge AI",
+   "count": 2
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 8
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 3
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 4
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh1",
+   "title": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "lang": "Dart",
+   "stars": "77,799",
+   "stars_today": "2,375 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "Gamer92000/echo-dot-assist",
+   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "lang": "C",
+   "stars": "3,793",
+   "stars_today": "281 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "ccch1mneyyy/dsh-TUI",
+   "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+   "lang": "TypeScript",
+   "stars": "9,685",
+   "stars_today": "83 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "armanlife/arman-vpn-client",
+   "url": "https://github.com/armanlife/arman-vpn-client",
+   "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+   "lang": "Go",
+   "stars": "2,514",
+   "stars_today": "340 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": "26,065",
+   "stars_today": "354 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": "7,451",
+   "stars_today": "142 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 759,
+   "id": "n0"
+  },
+  {
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 582,
+   "id": "n1"
+  },
+  {
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 527,
+   "id": "n2"
+  },
+  {
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 295,
+   "id": "n3"
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 260,
+   "id": "n4"
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 226,
+   "id": "n5"
+  },
+  {
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 170,
+   "id": "n6"
+  },
+  {
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 138,
+   "id": "n7"
+  },
+  {
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 135,
+   "id": "n8"
+  },
+  {
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 132,
+   "id": "n9"
+  },
+  {
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 126,
+   "id": "n10"
+  },
+  {
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 124,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Vercel Drives",
+   "url": "https://www.producthunt.com/products/vercel",
+   "desc": "Persistent file storage for AI agents without a sandbox Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Bun 1.5",
+   "url": "https://www.producthunt.com/products/bun-4",
+   "desc": "Compile TypeScript and JavaScript to native executables Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Diffkind",
+   "url": "https://www.producthunt.com/products/diffkind",
+   "desc": "Catch broken API calls and get draft PRs when APIs change Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Pushary for Partners",
+   "url": "https://www.producthunt.com/products/pushary",
+   "desc": "Bring users back when your AI agent needs their OK Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Creature Lab",
+   "url": "https://www.producthunt.com/products/creature-lab",
+   "desc": "Turn a robot's fall into a regression test Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "HeyMint",
+   "url": "https://www.producthunt.com/products/hey-mint",
+   "desc": "Open-source voice assistant that lives in your Mac's notch Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Hunted Space 3",
+   "url": "https://www.producthunt.com/products/hunted-space",
+   "desc": "Your Product Hunt HQ: early stats, insights and dashboards Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Key Weave",
+   "url": "https://www.producthunt.com/products/key-weave",
+   "desc": "Offline two-hand piano accompaniment plugin (VST3/AU) Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "desc": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "desc": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
