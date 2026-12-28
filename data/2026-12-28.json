@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28 10:12",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 13
+  },
+  {
+   "name": "Hacker News",
+   "count": 29
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 1
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 5
+  },
+  {
+   "name": "The Verge AI",
+   "count": 0
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 4
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 0
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 2
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 1
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 4
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh2",
+   "title": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "lang": "Python",
+   "stars": "126,887",
+   "stars_today": "1,913 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "openai/whisper",
+   "url": "https://github.com/openai/whisper",
+   "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
+   "lang": "Python",
+   "stars": "116,345",
+   "stars_today": "204 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "yushui2022/Moltskin-Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "lang": "Python",
+   "stars": "1,214",
+   "stars_today": "227 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+   "lang": "JavaScript",
+   "stars": "14,671",
+   "stars_today": "1,529 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "agegr/pi-web",
+   "url": "https://github.com/agegr/pi-web",
+   "desc": "Web UI for the pi coding agent",
+   "lang": "TypeScript",
+   "stars": "9,554",
+   "stars_today": "200 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "lusor-ai/lusor",
+   "url": "https://github.com/lusor-ai/lusor",
+   "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "lang": "TypeScript",
+   "stars": "1,815",
+   "stars_today": "58 stars today"
+  },
+  {
+   "id": "gh12",
+   "title": "NVIDIA/warp",
+   "url": "https://github.com/NVIDIA/warp",
+   "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "lang": "Python",
+   "stars": "8,121",
+   "stars_today": "230 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Pulling up the ladder, locking down the future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1070,
+   "id": "n0"
+  },
+  {
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 596,
+   "id": "n1"
+  },
+  {
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 554,
+   "id": "n2"
+  },
+  {
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 467,
+   "id": "n3"
+  },
+  {
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 465,
+   "id": "n4"
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 355,
+   "id": "n5"
+  },
+  {
+   "title": "I spent 4 days trying to fake a human mouse",
+   "url": "https://sylvestre.dev/blog/human-mouse-movement",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 348,
+   "id": "n6"
+  },
+  {
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 335,
+   "id": "n7"
+  },
+  {
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 310,
+   "id": "n8"
+  },
+  {
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 287,
+   "id": "n9"
+  },
+  {
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 260,
+   "id": "n10"
+  },
+  {
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 223,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Tower of HN",
+   "url": "https://www.producthunt.com/products/tower-of-hn",
+   "desc": "Walk into Hacker News and hear the comments out loud Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Reverse API Engineer",
+   "url": "https://www.producthunt.com/products/reverse-api-engineer",
+   "desc": "Turn websites into typed API clients Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "ElevenLabs Voice Design v4",
+   "url": "https://www.producthunt.com/products/elevenlabs",
+   "desc": "Create realistic AI voices from a simple text description Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "T3 Code v0.1.18",
+   "url": "https://www.producthunt.com/products/t3-code",
+   "desc": "Run all your coding agents from one open source app Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Hy4.1-flash",
+   "url": "https://www.producthunt.com/products/hunyuan-a13b",
+   "desc": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Traversal: Remote Desktop",
+   "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+   "desc": "Remote Desktop for Mac on iPhone Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Blood Browser",
+   "url": "https://www.producthunt.com/products/blood-browser",
+   "desc": "A 26 MB headless browser written from scratch in Blood Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "whatthefuck.in",
+   "url": "https://www.producthunt.com/products/whatthefuck-in",
+   "desc": "Everyday things, cut in half. A new chart every day. Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "desc": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "desc": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are mo",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "desc": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: th",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "Personal Agents, Clearly Explained for 2027: Grok Bot, Muse, Dots, Duet, Instinct | Josh Elman",
+   "url": "https://creatoreconomy.so/p/how-much-should-you-trust-your-ai-agent-josh-elman",
+   "desc": "Watch now (45 mins) | An a16z partner on which personal agents he uses, why VCs are pouring billions into this space, and why trust will be what separates the winners",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b15"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
