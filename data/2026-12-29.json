@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29 12:14",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 11
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 6
+  },
+  {
+   "name": "The Verge AI",
+   "count": 4
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 6
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 0
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh1",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": "22,877",
+   "stars_today": "1,853 stars today"
+  },
+  {
+   "id": "gh2",
+   "title": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "lang": "Rust",
+   "stars": "4,001",
+   "stars_today": "841 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "28,563",
+   "stars_today": "1,546 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1900,
+   "id": "n0"
+  },
+  {
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1397,
+   "id": "n1"
+  },
+  {
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 780,
+   "id": "n2"
+  },
+  {
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 706,
+   "id": "n3"
+  },
+  {
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 685,
+   "id": "n4"
+  },
+  {
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 535,
+   "id": "n5"
+  },
+  {
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 487,
+   "id": "n6"
+  },
+  {
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 457,
+   "id": "n7"
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 364,
+   "id": "n8"
+  },
+  {
+   "title": "What will enter the public domain in 2027?",
+   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 348,
+   "id": "n9"
+  },
+  {
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 293,
+   "id": "n10"
+  },
+  {
+   "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+   "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 268,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "World Model for Agentic Commerce",
+   "url": "https://www.producthunt.com/products/gordon-world-model",
+   "desc": "Stress-test your store checkout with AI agents before launch Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "NotClass",
+   "url": "https://www.producthunt.com/products/notclass",
+   "desc": "A whiteboard with an AI teacher that won’t think for you Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Grind",
+   "url": "https://www.producthunt.com/products/grind-4",
+   "desc": "A macOS app for managing your beats and loops Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Willow Notetaker for iOS",
+   "url": "https://www.producthunt.com/products/willow-voice",
+   "desc": "Meeting notes you can take with you Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Claude Cross-Project Messaging",
+   "url": "https://www.producthunt.com/products/claude",
+   "desc": "Let your Claude projects talk to each other Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "AI Engineering from Scratch",
+   "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+   "desc": "From neural nets to production AI in 542 free lessons Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Conjuro",
+   "url": "https://www.producthunt.com/products/conjuro",
+   "desc": "Client calls to tasks to invoices, nothing goes unbilled Discussion | Link"
+  },
+  {
+   "id": "ph8",
+   "title": "AIWriteBook",
+   "url": "https://www.producthunt.com/products/aiwritebook",
+   "desc": "Write, edit, format and distribute books in your voice Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "url": "https://latent.space/p/ai-media-2026/",
+   "desc": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b4"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
