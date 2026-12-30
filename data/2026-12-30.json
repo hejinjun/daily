@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30 10:46",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 11
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 8
+  },
+  {
+   "name": "The Verge AI",
+   "count": 6
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 4
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": "13,277",
+   "stars_today": "2,086 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+   "lang": "TypeScript",
+   "stars": "7,961",
+   "stars_today": "295 stars today"
+  },
+  {
+   "id": "gh5",
+   "title": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "lang": "Go",
+   "stars": "96,739",
+   "stars_today": "280 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "360,964",
+   "stars_today": "1,134 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "lang": "Rust",
+   "stars": "133,108",
+   "stars_today": "561 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": "277,575",
+   "stars_today": "390 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1557,
+   "id": "n0"
+  },
+  {
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 781,
+   "id": "n1"
+  },
+  {
+   "title": "Europe's Electricity, Live",
+   "url": "https://380kv.eu/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 605,
+   "id": "n2"
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 459,
+   "id": "n3"
+  },
+  {
+   "title": "1700 rave tapes uploaded to the Internet Archive",
+   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 379,
+   "id": "n4"
+  },
+  {
+   "title": "Why is everyone making the same game?",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 327,
+   "id": "n5"
+  },
+  {
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 324,
+   "id": "n6"
+  },
+  {
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "url": "https://github.com/constantterm/gln",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 298,
+   "id": "n7"
+  },
+  {
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 246,
+   "id": "n8"
+  },
+  {
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 182,
+   "id": "n9"
+  },
+  {
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 166,
+   "id": "n10"
+  },
+  {
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 155,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Roque",
+   "url": "https://www.producthunt.com/products/roque",
+   "desc": "One workspace and shared memory for all your AI agents Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "NVIDIA Open Computer Agent (NOCA)",
+   "url": "https://www.producthunt.com/products/nvidia",
+   "desc": "Open-source AI agent for secure computer automation Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Neuralis",
+   "url": "https://www.producthunt.com/products/neuralis",
+   "desc": "Self-hosted AI operating system for your team and agents Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Ask by AllthingsPM",
+   "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+   "desc": "Ask a product question, see who said it and where Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Stint Browser",
+   "url": "https://www.producthunt.com/products/stint",
+   "desc": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Cloudy",
+   "url": "https://www.producthunt.com/products/cloudy-7",
+   "desc": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Poolside Desktop Assistant",
+   "url": "https://www.producthunt.com/products/poolside",
+   "desc": "Run multiple coding agents on macOS Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Rimlet",
+   "url": "https://www.producthunt.com/products/rimlet",
+   "desc": "Control your Mac from the edges of its trackpad Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "desc": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "Quoting Amos Wenger",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "desc": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. ",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "desc": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Proje",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "2026 Interconnects year in review",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "desc": "Four years writing every week about AI.",
+   "source": "Interconnects（Nathan Lambert）",
+   "lang": "en",
+   "id": "b4"
+  },
+  {
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "url": "https://latent.space/p/dailygram/",
+   "desc": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b5"
+  },
+  {
+   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "url": "https://latent.space/p/ainews-declaude/",
+   "desc": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
