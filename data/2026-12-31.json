@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31 10:49",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 16
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 6
+  },
+  {
+   "name": "The Verge AI",
+   "count": 5
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 7
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 0
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 0
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh0",
+   "title": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": "32,899",
+   "stars_today": "2,574 stars today"
+  },
+  {
+   "id": "gh3",
+   "title": "OpenBMB/VoxCPM",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "lang": "Python",
+   "stars": "46,795",
+   "stars_today": "495 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "lang": "JavaScript",
+   "stars": "70,009",
+   "stars_today": "313 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": "89,832",
+   "stars_today": "403 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars": "226,496",
+   "stars_today": "515 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": "346,183",
+   "stars_today": "541 stars today"
+  },
+  {
+   "id": "gh12",
+   "title": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "lang": "Rust",
+   "stars": "6,062",
+   "stars_today": "1,170 stars today"
+  },
+  {
+   "id": "gh15",
+   "title": "togg53192-cmd/jailbreaks",
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "desc": "LIST OF ALL MY JAILBREAKS",
+   "lang": "",
+   "stars": "33,087",
+   "stars_today": "1,164 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 954,
+   "id": "n0"
+  },
+  {
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 770,
+   "id": "n1"
+  },
+  {
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 418,
+   "id": "n2"
+  },
+  {
+   "title": "A list of websites that are closed for the holidays",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 374,
+   "id": "n3"
+  },
+  {
+   "title": "RSS is the modern web at a more sensible pace",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 336,
+   "id": "n4"
+  },
+  {
+   "title": "Down the USB-C rabbit hole",
+   "url": "https://chuck.is/usb-c/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 330,
+   "id": "n5"
+  },
+  {
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 326,
+   "id": "n6"
+  },
+  {
+   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 182,
+   "id": "n7"
+  },
+  {
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 170,
+   "id": "n8"
+  },
+  {
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 166,
+   "id": "n9"
+  },
+  {
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 160,
+   "id": "n10"
+  },
+  {
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 148,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Remote for Aware Sessions",
+   "url": "https://www.producthunt.com/products/aware-10",
+   "desc": "Share a live coding agent session with a link Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "YapShelf",
+   "url": "https://www.producthunt.com/products/yapshelf",
+   "desc": "Turn the AI chats you already have into a second brain Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Ideogram Canvas",
+   "url": "https://www.producthunt.com/products/ideogram",
+   "desc": "Build reusable AI workflows for image, video and 3D Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Bloodmotion",
+   "url": "https://www.producthunt.com/products/bloodmotion",
+   "desc": "Open-source software to turn HTML to video without a browser Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "GitHub Copilot Automations for JetBrains",
+   "url": "https://www.producthunt.com/products/github-copilot",
+   "desc": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "TapeREC - Cassette Memo",
+   "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+   "desc": "A tactile analog cassette voice recorder for iPhone Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Tesser",
+   "url": "https://www.producthunt.com/products/tesser-2",
+   "desc": "A cloud machine for every coding agent and worktree Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Left on README",
+   "url": "https://www.producthunt.com/products/left-on-readme",
+   "desc": "See how you treat your coding agents, and what they cost Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "desc": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's fru",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "desc": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b5"
+  },
+  {
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "url": "https://latent.space/p/ainews-gemini-4-breach/",
+   "desc": "December 29, 2026 — CFP closes tomorrow!",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "Use My Free /Wrapped Skill to Review Your Year and Plan for 2027",
+   "url": "https://creatoreconomy.so/p/use-my-free-wrapped-skill-to-review-your-year-and-plan",
+   "desc": "Get 10+ unique insights from your AI chats in ChatGPT, Claude, and Antigravity. Plus, a look back at my year and what’s next after going independent.",
+   "source": "Peter Yang（Creator Economy）",
+   "lang": "en",
+   "id": "b9"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
