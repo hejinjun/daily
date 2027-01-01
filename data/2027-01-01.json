@@ -1,0 +1,365 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01 10:51",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 11
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 3
+  },
+  {
+   "name": "The Verge AI",
+   "count": 1
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 2
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh2",
+   "title": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": "56,030",
+   "stars_today": "207 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "soxoj/maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "lang": "Python",
+   "stars": "43,001",
+   "stars_today": "152 stars today"
+  },
+  {
+   "id": "gh7",
+   "title": "hatchet-dev/hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "lang": "Go",
+   "stars": "8,794",
+   "stars_today": "35 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "lang": "Python",
+   "stars": "88,331",
+   "stars_today": "376 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "OpenBMB/MiniCPM-o",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "desc": "See, listen, and speak while thinking and acting.",
+   "lang": "Python",
+   "stars": "28,076",
+   "stars_today": "213 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1328,
+   "id": "n0"
+  },
+  {
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 735,
+   "id": "n1"
+  },
+  {
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 691,
+   "id": "n2"
+  },
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 617,
+   "id": "n3"
+  },
+  {
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 321,
+   "id": "n4"
+  },
+  {
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 305,
+   "id": "n5"
+  },
+  {
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 253,
+   "id": "n6"
+  },
+  {
+   "title": "What Do People Do All Day?",
+   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 220,
+   "id": "n7"
+  },
+  {
+   "title": "Niri 26.12 Released",
+   "url": "https://lwn.net/Articles/1117144/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 180,
+   "id": "n8"
+  },
+  {
+   "title": "Ask HN: Good Alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 160,
+   "id": "n9"
+  },
+  {
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 156,
+   "id": "n10"
+  },
+  {
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 139,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Notion Custom Blocks",
+   "url": "https://www.producthunt.com/products/notion",
+   "desc": "Build your own tools inside Notion by describing them Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Firecrawl People Search",
+   "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+   "desc": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "0security",
+   "url": "https://www.producthunt.com/products/0security",
+   "desc": "Open source AI agents that find and fix security holes Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "ActionMeshV2 by Meta",
+   "url": "https://www.producthunt.com/products/meta",
+   "desc": "Turn a video into a moving 3D model Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Stem Fission by Meta",
+   "url": "https://www.producthunt.com/products/meta",
+   "desc": "Split any song into vocals, drums, bass and the rest Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Unsloth Creative Studio",
+   "url": "https://www.producthunt.com/products/unsloth",
+   "desc": "Create images, video and audio with local AI Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "blood-dav",
+   "url": "https://www.producthunt.com/products/blood-dav",
+   "desc": "WebDAV in one binary. Written in Blood. Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "Murror: Practice Care",
+   "url": "https://www.producthunt.com/products/murror",
+   "desc": "Practice giving care, and feel it come back Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "Quoting Ben Collins",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "desc": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  },
+  {
+   "title": "unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "desc": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that projec",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b1"
+  },
+  {
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "desc": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmark",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b2"
+  },
+  {
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "desc": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+   "source": "Ahead of AI（Sebastian Raschka）",
+   "lang": "en",
+   "id": "b5"
+  },
+  {
+   "title": "9,502 programming languages in one self-reproducing loop",
+   "url": "https://ghuntley.com/quine/",
+   "desc": "I built a 9,502-language quine relay running offline inside Wasmer Wasm sandboxes. More than a world record, it proves something bigger: LLMs can program in every programming language that exists right now.",
+   "source": "Geoffrey Huntley",
+   "lang": "en",
+   "id": "b6"
+  },
+  {
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "url": "https://latent.space/p/ainews-grok-5/",
+   "desc": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b7"
+  },
+  {
+   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+   "url": "https://latent.space/p/2026-recap/",
+   "desc": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b8"
+  },
+  {
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "desc": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+   "source": "Latent Space（swyx）",
+   "lang": "en",
+   "id": "b9"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
