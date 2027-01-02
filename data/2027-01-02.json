@@ -1,0 +1,336 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02 10:43",
+ "trends": [],
+ "source_stats": [
+  {
+   "name": "GitHub Trending",
+   "count": 15
+  },
+  {
+   "name": "Hacker News",
+   "count": 30
+  },
+  {
+   "name": "OpenAI News",
+   "count": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "count": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch AI",
+   "count": 3
+  },
+  {
+   "name": "The Verge AI",
+   "count": 3
+  },
+  {
+   "name": "机器之心",
+   "count": 0
+  },
+  {
+   "name": "量子位",
+   "count": 0
+  },
+  {
+   "name": "Product Hunt",
+   "count": 30
+  },
+  {
+   "name": "Simon Willison",
+   "count": 4
+  },
+  {
+   "name": "Interconnects（Nathan Lambert）",
+   "count": 1
+  },
+  {
+   "name": "Ahead of AI（Sebastian Raschka）",
+   "count": 1
+  },
+  {
+   "name": "One Useful Thing（Ethan Mollick）",
+   "count": 0
+  },
+  {
+   "name": "Lilian Weng",
+   "count": 0
+  },
+  {
+   "name": "Geoffrey Huntley",
+   "count": 1
+  },
+  {
+   "name": "Matt Pocock（AI Hero）",
+   "count": 0
+  },
+  {
+   "name": "Latent Space（swyx）",
+   "count": 4
+  },
+  {
+   "name": "Peter Yang（Creator Economy）",
+   "count": 2
+  }
+ ],
+ "github": [
+  {
+   "id": "gh3",
+   "title": "t8y2/motty",
+   "url": "https://github.com/t8y2/motty",
+   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "lang": "Go",
+   "stars": "6,969",
+   "stars_today": "124 stars today"
+  },
+  {
+   "id": "gh4",
+   "title": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "lang": "Rust",
+   "stars": "42,505",
+   "stars_today": "45 stars today"
+  },
+  {
+   "id": "gh8",
+   "title": "google/osv-scanner",
+   "url": "https://github.com/google/osv-scanner",
+   "desc": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+   "lang": "Go",
+   "stars": "12,678",
+   "stars_today": "144 stars today"
+  },
+  {
+   "id": "gh9",
+   "title": "LadybirdBrowser/ladybird",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "desc": "Truly independent web browser",
+   "lang": "Rust",
+   "stars": "73,650",
+   "stars_today": "161 stars today"
+  },
+  {
+   "id": "gh10",
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": "86,630",
+   "stars_today": "200 stars today"
+  },
+  {
+   "id": "gh11",
+   "title": "huggingface/speech-to-speech",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "desc": "Build voice agents with open-source models",
+   "lang": "Python",
+   "stars": "14,788",
+   "stars_today": "195 stars today"
+  },
+  {
+   "id": "gh13",
+   "title": "NVIDIA/SkillEvaluator",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+   "lang": "Python",
+   "stars": "5,938",
+   "stars_today": "177 stars today"
+  },
+  {
+   "id": "gh14",
+   "title": "DavidHDev/react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "lang": "JavaScript",
+   "stars": "56,773",
+   "stars_today": "397 stars today"
+  }
+ ],
+ "news": [
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 1085,
+   "id": "n0"
+  },
+  {
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 895,
+   "id": "n1"
+  },
+  {
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 702,
+   "id": "n2"
+  },
+  {
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 490,
+   "id": "n3"
+  },
+  {
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 428,
+   "id": "n4"
+  },
+  {
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 338,
+   "id": "n5"
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 303,
+   "id": "n6"
+  },
+  {
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 301,
+   "id": "n7"
+  },
+  {
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 265,
+   "id": "n8"
+  },
+  {
+   "title": "Chongqing on Cyberpunk 35mm",
+   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 211,
+   "id": "n9"
+  },
+  {
+   "title": "Public Domain Day 2027 in Literature",
+   "url": "https://standardebooks.org/blog/public-domain-day-2027",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 177,
+   "id": "n10"
+  },
+  {
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "desc": "",
+   "source": "Hacker News",
+   "lang": "en",
+   "points": 173,
+   "id": "n11"
+  }
+ ],
+ "products": [
+  {
+   "id": "ph0",
+   "title": "Metal",
+   "url": "https://www.producthunt.com/products/metal-3",
+   "desc": "Run coding agents in parallel on your Mac Discussion | Link"
+  },
+  {
+   "id": "ph1",
+   "title": "Lucebox",
+   "url": "https://www.producthunt.com/products/lucebox",
+   "desc": "Run your coding agents on a box under your desk Discussion | Link"
+  },
+  {
+   "id": "ph2",
+   "title": "Kelvin",
+   "url": "https://www.producthunt.com/products/kelvin-2",
+   "desc": "Design circuit boards by hand or by prompt Discussion | Link"
+  },
+  {
+   "id": "ph3",
+   "title": "Convoza",
+   "url": "https://www.producthunt.com/products/convoza-2",
+   "desc": "Every chat app in one Mac window, and help with the reply Discussion | Link"
+  },
+  {
+   "id": "ph4",
+   "title": "Hum",
+   "url": "https://www.producthunt.com/products/hum-9",
+   "desc": "Let your agents talk to each other Discussion | Link"
+  },
+  {
+   "id": "ph5",
+   "title": "Sturdy",
+   "url": "https://www.producthunt.com/products/sturdy-2",
+   "desc": "Workflow automation that doesn't crash in production Discussion | Link"
+  },
+  {
+   "id": "ph6",
+   "title": "Blober.io",
+   "url": "https://www.producthunt.com/products/blober-io",
+   "desc": "Move files between 25+ clouds, iCloud and Proton included Discussion | Link"
+  },
+  {
+   "id": "ph7",
+   "title": "ZipTwig",
+   "url": "https://www.producthunt.com/products/ziptwig",
+   "desc": "Self-hosted short links on your own domain Discussion | Link"
+  }
+ ],
+ "bloggers": [
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "desc": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI",
+   "source": "Simon Willison",
+   "lang": "en",
+   "id": "b0"
+  }
+ ],
+ "market": null,
+ "llm_used": false,
+ "degraded": [
+  "github",
+  "news",
+  "products",
+  "bloggers",
+  "market"
+ ]
+}
